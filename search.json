@@ -4695,5 +4695,572 @@
     "title": "Quiz: Legal? Ethical?",
     "section": "",
     "text": "Quiz: Legal? Ethical?\nFor each scenario, decide (1) whether it is legal under current law in the place described (U.S. law unless stated otherwise), and (2) whether it is ethical. Use the cases, laws, and ethics frameworks from class.\nChoices (same for every question):\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\n\nNote for instructor: The “legal” half of each answer is based on the laws and cases in the slides. The “ethical” half is the most defensible answer using the course frameworks. Questions marked ⚑ have a contested ethical answer. You may want to accept both ethical answers there or regrade by hand.\n\n\nQuestion 1\nA startup builds a new programming platform. So that developers can reuse what they already know, it copies only the function names and parameter lists (the declaring code) of a popular proprietary API. Then it writes all of the code that actually does the work from scratch.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: a. Legal and ethical Feedback: This is Google v. Oracle (2021). The Supreme Court held that copying declaring code so that programmers could carry over their skills was fair use, because it was transformative and used only what was needed. Interoperability benefits developers and the public, and the original company’s implementation was not copied.\n\nQuestion 2\nA university research team wants to know whether a housing website shows rental ads differently depending on the user’s race. They create fake “sock puppet” accounts with different demographic profiles and record which ads each account sees. The website’s terms of service forbid fake accounts. The team publishes its findings and reports them to regulators.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: a. Legal and ethical Feedback: In Sandvig v. Barr (2020), a federal court ruled that violating terms of service for research does not, by itself, violate the Computer Fraud and Abuse Act. Van Buren (2021) narrowed the CFAA further. The company could still raise a contract claim, but this is not a crime. Ethically, auditing for discrimination protects people with little power, and housing discrimination is illegal under the Fair Housing Act (recall the DOJ’s 2022 settlement with Meta).\n\nQuestion 3\nA computer science student has a summer internship at a Minnesota bank. On weekends, using their own laptop and no bank resources, the student builds a mobile game and starts selling it. The game has nothing to do with banking.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: a. Legal and ethical Feedback: Invention assignment clauses can be broad, but Minnesota law limits them when the employee uses their own time and equipment and the invention is unrelated to the employer’s business. The student keeps ownership of the game. (Lesson from class: still read the IP clause before you sign!)\n\nQuestion 4\nAn engineer buys a competitor’s smart thermostat at a store. The device has no DRM or digital lock, and the purchase came with no license agreement. The engineer studies how the device talks to its server and uses what they learn to build an app that works with the thermostat.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: a. Legal and ethical Feedback: Reverse engineering a product you obtained legally is generally allowed under trade secret law. It can be limited by contracts (terms of service or EULAs) or by the DMCA if you bypass a digital lock, but neither applies here. Interoperability gives consumers more choice.\n\nQuestion 5\nPolice investigating a series of robberies get a warrant, based on probable cause, for four months of a suspect’s historical cell-site location records from the phone company.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: a. Legal and ethical Feedback: Carpenter v. United States (2018) requires a warrant for 7 or more days of historical cell-site location data. The police got one, and it targets one suspect for a specific crime. This is how the Fourth Amendment is supposed to work. Compare with Questions 6 and 14.\n\nQuestion 6\nA federal agency wants the location history of people in a city. Instead of getting a warrant, it buys location data that a data broker collected from weather and game apps.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: b. Legal but unethical Feedback: This is the data broker loophole. Carpenter requires a warrant to compel a phone company to hand over data. It does not stop the government from buying data. The Fourth Amendment Is Not For Sale Act passed the House in 2024 but is not law. Ethically, this gets around the protection Carpenter was meant to give, and it violates contextual integrity: people shared their location with a weather app, not with the government.\n\nQuestion 7\nA period-tracking app is not run by a doctor, hospital, or insurer. Its 40-page privacy policy says it “may share data with partners,” and it shares users’ cycle and pregnancy data with advertisers. The app operates in a state with no consumer health data law and no comprehensive privacy law.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: b. Legal but unethical Feedback: HIPAA covers only health care providers, insurers, and their business associates. It does not cover most health apps. Without a state law like Washington’s My Health My Data Act, the sharing is legal because it was disclosed. But “notice and choice” is not informed consent. Users cannot be expected to read and understand the policy. The flow breaks the norms of the context the data was shared in, and after Dobbs, it can put users at serious risk.\n\nQuestion 8\nFor one week, a social media platform secretly changes the feeds of hundreds of thousands of users. Some see fewer positive posts and some see fewer negative posts, so the company can measure whether it changes users’ moods. The company says that its terms of service count as consent.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: b. Legal but unethical Feedback: This is the Facebook emotional contagion study (2014). No law required consent, and the company faced no legal penalty. But by the Belmont Report standard, informed consent requires information, comprehension, and voluntariness, and users had none of these. Deliberately trying to change people’s emotional states goes well beyond ordinary A/B testing.\n\nQuestion 9\nA company owns no products. It buys a patent on “using a computer to match buyers and sellers of used goods” and sends letters to hundreds of small online shops. The letters demand $20,000 each, or the company will sue. Most shops pay because a lawsuit would cost far more, even though the patent would likely be invalidated under Alice.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: b. Legal but unethical Feedback: Owning a patent and threatening to enforce it is legal. Under Alice (2014), “do it on a computer” is not an inventive concept, so the patent is probably invalid, but someone has to pay to challenge it in court. This is a patent assertion entity (“patent troll”) using the cost of litigation as leverage. From a political economy view: who can afford to be sued?\n\nQuestion 10\nA shopping app shows a pop-up offering a paid premium tier. The button to decline says: “No thanks, I don’t care about saving money.”\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: b. Legal but unethical Feedback: This is confirmshaming, a dark pattern. It is manipulative but generally not illegal on its own, because it does not hide a charge or misrepresent the product. (Compare with Question 19, a dark pattern that does cross the legal line.) It is unethical because it uses guilt to push users into a choice they might not otherwise make.\n\nQuestion 11\nA data broker combines purchase histories, app data, and public records to build profiles of millions of U.S. consumers. It sells lists with labels like “Diabetes Interest” and “Expectant Parent” to marketers. None of these consumers ever dealt with the broker directly.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: b. Legal but unethical Feedback: The U.S. has no comprehensive federal privacy law, and data brokers are largely legal (the FTC’s 2014 report found categories like these). Some state laws now give opt-out rights, but most people do not know these brokers exist. Ethically, this is an aggregation and secondary use harm (Solove): harmless pieces of data are combined to infer sensitive health information without consent.\n\nQuestion 12 ⚑\nA user buys a movie from an online store. The movie is protected by DRM and plays only on certain devices. To watch it on a laptop the store does not support, the user runs a tool that removes the DRM. They do not share the file with anyone.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: c. Illegal but ethical Feedback: DMCA § 1201 makes it illegal to bypass digital locks even for a use that would otherwise be legal, and there is no general exemption for personal format-shifting. Many people would say it is ethical: the user paid for the movie, did not share it, and the owner lost nothing. This is the “you bought it, but do you own it?” problem.\n\nQuestion 13 ⚑\nA court uses a proprietary risk-assessment tool to inform bail decisions. The vendor refuses to disclose how it works and calls it a trade secret. An employee of the vendor finds evidence that the tool uses ZIP code in a way that heavily disadvantages Black defendants. After raising the concern internally and being ignored, the employee leaks the relevant source code to a journalist.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: c. Illegal but ethical Feedback: Leaking a trade secret violates the employee’s confidentiality obligations and is likely misappropriation under the Defend Trade Secrets Act. Recall State v. Loomis: trade secrets can prevent defendants from examining the tools used against them. Many would argue that exposing a proxy for race in a system that affects people’s liberty, after internal channels failed, is ethically justified. Your framework matters here: a deontologist focused on duties to the employer may disagree with a consequentialist or justice-based view.\n\nQuestion 14\nPolice want four months of a suspect’s historical cell-site location records. Instead of a warrant, they use a court order that requires less than probable cause, and the phone company hands over the records.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: These are the facts of Carpenter v. United States (2018). The Supreme Court held that getting 7 or more days of cell-site location records is a search that requires a warrant. As Chief Justice Roberts wrote, such records reveal a person’s “familial, political, professional, religious, and sexual associations.”\n\nQuestion 15\nA photo-sharing app automatically scans users’ faces and creates face templates so it can suggest tags. It does this for users in Illinois and does not get their written consent.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: Illinois’ Biometric Information Privacy Act (BIPA) requires informed written consent before collecting biometric identifiers, and it lets individuals sue. Facebook paid $650 million to settle a BIPA class action over photo tagging. Biometrics cannot be changed like a password, so collecting them without consent is a serious harm.\n\nQuestion 16\nA startup includes a library licensed under the GPL v3 in its desktop app. It sells and distributes the app to customers but refuses to release the app’s source code.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: The GPL is a strong copyleft license. If you distribute a program that includes GPL code, the whole program must be released under the GPL. Breaking the license terms means the startup has no permission to use the code, which is copyright infringement. It also takes from the commons without giving back on the terms the authors chose. (If the library were MIT-licensed, keeping the copyright notice would have been enough.)\n\nQuestion 17\nAfter a summer internship, a student copies the code they wrote for their employer’s internal tool into a public GitHub repository to show off in their portfolio. They did not ask for permission.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: Code written by an employee within the scope of the job is work made for hire, so it belongs to the employer, not the student. Publishing it is copyright infringement and may expose trade secrets. It also breaks the trust the employer placed in the student. Ask for permission or describe the project without the code.\n\nQuestion 18\nAn AI company downloads millions of books from a pirate website and keeps them in a permanent internal library, which it uses to train its language models.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: In Bartz v. Anthropic (2025), the court found that training on lawfully purchased books was fair use. Downloading and keeping pirated copies was not. The case settled for $1.5 billion, about $3,000 per book. Authors were not paid or asked, and the company profited from their work.\n\nQuestion 19\nA meditation app’s signup page says “$4.99 to unlock all content.” In small gray text below the button, it says the charge repeats every month. Canceling requires calling a phone line that is open only two hours per day.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: This combines hidden subscription and hard to cancel dark patterns. Charging a recurring fee under the pretense of a one-time fee is a deceptive practice under Section 5 of the FTC Act, and the FTC has brought cases against practices like this. Unlike the confirmshaming in Question 10, this misleads users about what they are paying.\n\nQuestion 20\nA website serving users in France asks for consent to share their data with advertising partners. The “I agree” box is pre-checked, and users must find and uncheck it to refuse.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: Under the GDPR, consent must be freely given, specific, informed, and unambiguous, and pre-checked boxes do not count. GDPR fines can reach 4% of a company’s worldwide annual turnover. Using defaults to manufacture consent the user never actively gave is unethical.\n\nQuestion 21\nA company hiring for jobs in New York City uses an AI tool to screen and rank résumés. It has never had a bias audit done on the tool, and it does not tell candidates that an automated tool is being used.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: NYC Local Law 144 (2023) requires employers using automated employment decision tools to have an annual independent bias audit, publish selection rates and impact ratios, and notify candidates. Using an unaudited tool hides possible disparate impact from the people affected (recall the four-fifths rule and Mobley v. Workday).\n\nQuestion 22\nA high school student uses an AI image generator to create sexually explicit fake images of a classmate and posts them in a group chat.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: d. Illegal and unethical Feedback: The federal Take It Down Act makes it a crime to knowingly publish nonconsensual intimate images, including AI-generated “digital forgeries,” and it is especially strict when minors are depicted. It is also an example of reactive regulation: the law came after widely reported harms, like the Grok deepfakes. The harm to the victim is severe, and there was no consent.\n\nQuestion 23 ⚑\nA university research team legally licenses a commercial AI résumé-screening tool that many employers use. The tool’s model is encrypted to prevent copying, and the license forbids reverse engineering. The researchers suspect the tool scores applicants with disabilities lower, so they bypass the encryption to examine how scores are computed. They find an impact ratio of 0.55 for applicants who mention a disability, publish their results, and share them with the EEOC.\n\nLegal and ethical\nLegal but unethical\nIllegal but ethical\nIllegal and unethical\n\nCorrect answer: c. Illegal but ethical Feedback: DMCA § 1201 makes it illegal to bypass a technical protection measure, even for a use that would otherwise be legal. The Copyright Office’s exemption covers good-faith testing for security flaws, not testing for bias. Breaking the license terms also exposes the team to a breach-of-contract claim. This is the legal risk of auditing from class. Many would still call the audit ethical. An impact ratio of 0.55 is far below the four-fifths rule, so it is strong evidence of disparate impact. Job seekers with disabilities have no other way to find out how they are being scored. Unlike the sock-puppet audit in Question 2, this audit had to break a digital lock, and that is what makes it illegal."
+  },
+  {
+    "objectID": "slides/slides-09-01.html#qa-10-minutes",
+    "href": "slides/slides-09-01.html#qa-10-minutes",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Q&A (10 minutes)",
+    "text": "Q&A (10 minutes)\nQ&A about ethics, computing, and logistics of the course.\nNo question is too silly, naive, controversial, basic, or advanced."
+  },
+  {
+    "objectID": "slides/slides-09-01.html#warm-up",
+    "href": "slides/slides-09-01.html#warm-up",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Warm-up",
+    "text": "Warm-up\nBefore we start, answer in your journal:\n\nFinish the sentence: “In ten years, AI will…” Write one hopeful and one pessimistic version\nWhere did your picture of the future of AI come from (news, movies, tech CEOs, professors, friends, your own use)?\nWho do you think gets to decide what the future of AI looks like?"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#from-past-to-present",
+    "href": "slides/slides-09-01.html#from-past-to-present",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "From past to present",
+    "text": "From past to present\nSo far in the course we have looked at:\n\nHistory of transformative technologies: automation bias, unequal harms, reactive regulation\nPresent issues: algorithmic bias, fairness, audits, privacy, surveillance, algorithmic justice, intellectual property, and the commons\n\nNow we start looking to the future. This module asks:\n\nWhat is frontier AI, and why do some people think it is different from the AI we have studied so far?\nWhat are the promises and risks being claimed, and who is making those claims?\nWhose future is being built, and are there other ways to build it?"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#definitions",
+    "href": "slides/slides-09-01.html#definitions",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Definitions",
+    "text": "Definitions\n\nFrontier AI: “highly capable general-purpose AI models that can perform a wide variety of tasks and match or exceed the capabilities present in today’s most advanced models” (UK Government, 2023)\nGeneral-purpose AI (GPAI): the term used by the EU AI Act and the International AI Safety Report for models that can do many different tasks rather than one narrow task\nArtificial general intelligence (AGI): a hypothetical form of artificial intelligence that matches or exceeds human capabilities across most or all cognitive tasks. Different people mean different things by “human-level inteligence”.\nFoundation model: a model trained on broad data at scale that can be adapted to many downstream tasks (Bommasani et al., 2021)\n\nNotice: “frontier” is a moving target. It is defined relative to the best models that exist right now."
+  },
+  {
+    "objectID": "slides/slides-09-01.html#narrow-ai-vs.-general-purpose-ai",
+    "href": "slides/slides-09-01.html#narrow-ai-vs.-general-purpose-ai",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Narrow AI vs. general-purpose AI",
+    "text": "Narrow AI vs. general-purpose AI\n\n\n\n\n\n\n\n\n\nNarrow AI\nGeneral-purpose AI\n\n\n\n\nExamples\nCOMPAS, credit scoring, face recognition, spam filters\nLarge language models (Claude, GPT, Gemini, Llama, DeepSeek), multimodal models, AI agents\n\n\nTask\nOne task, decided in advance\nMany tasks, many decided after release by users\n\n\nWho builds it\nMany companies and agencies\nA small number of very well-funded labs\n\n\nHarms\nTied to a specific decision (bail, loans, hiring)\nSpread across many uses, hard to predict in advance"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#why-frontier-scale",
+    "href": "slides/slides-09-01.html#why-frontier-scale",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Why “frontier”? Scale",
+    "text": "Why “frontier”? Scale\n\nScaling laws (Kaplan et al., 2020; Hoffmann et al., 2022): model performance improves predictably with more compute, more data, and more parameters\nTraining compute for frontier models has grown roughly 4-5x per year since 2010 (Epoch AI)\nFrontier training runs now cost hundreds of millions of dollars and require data centers with tens of thousands of specialized chips\nLaws use compute as a proxy for risk: the EU AI Act presumes “systemic risk” for GPAI models trained with more than 10^25 FLOPs\n\nDiscussion: Is compute a good proxy for how dangerous or beneficial a model is? What does it leave out?"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#why-frontier-agents",
+    "href": "slides/slides-09-01.html#why-frontier-agents",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Why “frontier”? Agents",
+    "text": "Why “frontier”? Agents\nFrontier AI has moved from chatbots (answer a question) to agents (take actions over many steps):\n\nMETR (2025) measured the length of software tasks (in human time) that AI agents can complete, and found that this “time horizon” has been doubling roughly every 7 months. “[…] in under a decade, we will see AI agents that can independently complete a large fraction of software tasks that currently take humans days or weeks”\nThe International AI Safety Report (2026) found progress has been strongest in mathematics, coding, and autonomous operation, while evidence about risks emerges much more slowly than capabilities. “Most risk management initiatives remain voluntary, but a few jurisdictions are beginning to formalise some practices as legal requirements.”\nMarket is also reacting, United Airlines banned AI Bots from booking flights. They claim that “sharing account credentials with personal, third-party, AI assistants can expose sensitive information”"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#the-promises",
+    "href": "slides/slides-09-01.html#the-promises",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "The promises",
+    "text": "The promises\nClaims made by AI labs, governments, and researchers:\n\nScience and health: AlphaFold predicted the structure of nearly all known proteins (2024 Nobel Prize in Chemistry). AI is used in drug discovery, materials science, and weather forecasting\nProductivity: coding assistants, writing support, customer service, translation\nAccess: tutoring, medical and legal information, accessibility tools (captioning, image descriptions, speech for people who cannot speak)\nLanguage: translation and speech technology for languages that have had little resources"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#who-makes-the-promises",
+    "href": "slides/slides-09-01.html#who-makes-the-promises",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Who makes the promises?",
+    "text": "Who makes the promises?\n\nHype is not neutral.\nAI companies need to raise very large amounts of capital, and promises of transformative benefits justify enormous valuations and investments\nClaims about artificial general intelligence (AGI) arriving soon come mostly from people who are building it and selling it\nMany benefits are projected, while many harms are documented"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#two-communities-two-vocabularies",
+    "href": "slides/slides-09-01.html#two-communities-two-vocabularies",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Two communities, two vocabularies",
+    "text": "Two communities, two vocabularies\n\n\n\n\nAI ethics\nAI safety\n\n\n\n\nFocus\nHarms happening now to real people\nRisks from more capable future systems\n\n\nExamples\nBias, surveillance, labor exploitation, misinformation, environmental costs, concentration of power\nMisuse for bioweapons or cyberattacks, loss of control over autonomous systems, deception\n\n\nKey texts\nBender, Gebru et al. (2021) “Stochastic Parrots”\nStatement on AI Risk (CAIS, 2023)\n\n\n\nThese communities often disagree about what to prioritize. But are these risks really in competition?"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#statement-on-ai-risk-2023",
+    "href": "slides/slides-09-01.html#statement-on-ai-risk-2023",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Statement on AI Risk (2023)",
+    "text": "Statement on AI Risk (2023)\nSigned by hundreds of AI researchers and the heads of major AI labs:\n\nMitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.\n\nCritiques:\n\nFocus on speculative future harms can distract from documented present harms\nIt can position the labs themselves as the only ones able to save us from what they are building\nOthers respond that preparing for low-probability, high-impact risks is what responsible engineers do (think back to Ariane 5 and safety-critical systems)"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#risk-categories",
+    "href": "slides/slides-09-01.html#risk-categories",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Risk categories",
+    "text": "Risk categories\nThe International AI Safety Report groups risks from general-purpose AI into three categories:\n\nMalicious use: scams and fraud, non-consensual deepfakes, manipulation and disinformation, cyberattacks, help with biological and chemical weapons\nMalfunctions: unreliability and “hallucinations,” bias, loss of control over systems that pursue goals in unintended ways\nSystemic risks: labor market disruption, concentration of power in a few companies and countries, environmental costs, privacy, copyright, and a global divide in who benefits"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#systemic-risk-concentration-of-power",
+    "href": "slides/slides-09-01.html#systemic-risk-concentration-of-power",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Systemic risk: concentration of power",
+    "text": "Systemic risk: concentration of power\n\nBuilding frontier models requires computation and cloud infrastructure (including chips supply), data, labor, and capital that only a handful of companies (and countries) control\nAI Now Institute (2023) argues that “AI” is primarily a story about concentrated economic power\nThe rise of a tech oligarchy: the implementation of an extreme ideological vision of the role that technology, by a small cohort of its wealthiest leaders in the world"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#systemic-risk-hidden-labor",
+    "href": "slides/slides-09-01.html#systemic-risk-hidden-labor",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Systemic risk: hidden labor",
+    "text": "Systemic risk: hidden labor\nFrontier models depend on large amounts of human work that is mostly invisible:\n\nData labeling, content moderation, and reinforcement learning from human feedback (RLHF) are often outsourced to workers in the Global South\nTIME (2023) reported that workers in Kenya were paid less than $2 per hour to label violent and sexual content to make ChatGPT less toxic, with lasting psychological harm\nGray, M. L., & Suri, S. (2019) call this “ghost work”"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#systemic-risk-environment",
+    "href": "slides/slides-09-01.html#systemic-risk-environment",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Systemic risk: environment",
+    "text": "Systemic risk: environment\n\nData centers used about 1.5% of global electricity in 2024, and the International Energy Agency (2025) projects this will more than double by 2030, driven largely by AI\nData centers also use large amounts of water for cooling, often in regions already facing drought\nCosts are local (power bills, water, land, noise, pollution near data centers), while benefits are global and concentrated\n\nUnequal harms: who lives next to the data center?"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#evaluating-dangerous-capabilities",
+    "href": "slides/slides-09-01.html#evaluating-dangerous-capabilities",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Evaluating dangerous capabilities",
+    "text": "Evaluating dangerous capabilities\nHow do labs decide if a model is too dangerous to release?\n\nEvaluations (“evals”) and red teaming: testing models for dangerous capabilities (e.g., uplift for bioweapons, cyberattacks, autonomous replication) before release\nFrontier safety frameworks: voluntary company policies that commit to safeguards when models reach capability thresholds (e.g., Anthropic’s Responsible Scaling Policy, OpenAI’s Preparedness Framework, Google DeepMind’s Frontier Safety Framework)\nModel cards / system cards: public documents describing a model’s capabilities, evaluations, and limitations\n\nWho checks the checkers? Recall the audit module: first-party vs. third-party audits. (We will look at laws and governance next module.)"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#discussion-ethics-frameworks",
+    "href": "slides/slides-09-01.html#discussion-ethics-frameworks",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Discussion: Ethics frameworks",
+    "text": "Discussion: Ethics frameworks\n\nConsequentialism: How should we weigh documented present harms against uncertain future benefits and risks? Who is included in the calculation?\nDeontology: Do AI companies have a duty not to release systems they cannot fully explain or control, regardless of benefits?\nContractualism / Rawls: Behind the veil of ignorance, not knowing if you would be an AI lab founder, a data labeler in Nairobi, or someone living next to a data center, what rules for frontier AI would you choose?\nDigital humanism: Does frontier AI put humans at the center, or does it ask humans to adapt to it?"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#group-activity-risk-register",
+    "href": "slides/slides-09-01.html#group-activity-risk-register",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Group Activity: Risk register",
+    "text": "Group Activity: Risk register\nHere are some frontier AI capabilities:\n\nAn AI agent that can independently use your computer and accounts to complete tasks\nA voice model that can clone anyone’s voice from a 10-second clip\nA model that can find and exploit software vulnerabilities\nAn AI tutor that can teach any subject to any student\n\nFor each capability, what are:\n\nTwo benefits and who receives them\nTwo risks (one present harm, one future risk) and who bears them\nOne safeguard, and who should be responsible for it (developer, deployer, government, users, community)"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#references-and-further-readings",
+    "href": "slides/slides-09-01.html#references-and-further-readings",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nBender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? FAccT ’21.\nBengio, Y., et al. (2026). International AI Safety Report 2026.\nBommasani, R., et al. (2021). On the opportunities and risks of foundation models. arXiv:2108.07258.\nCenter for AI Safety (2023). Statement on AI Risk.\nCrawford, K. (2021). Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence. Yale University Press.\nGray, M. L., & Suri, S. (2019). Ghost Work: How to Stop Silicon Valley from Building a New Global Underclass. Houghton Mifflin Harcourt."
+  },
+  {
+    "objectID": "slides/slides-09-01.html#references-and-further-readings-1",
+    "href": "slides/slides-09-01.html#references-and-further-readings-1",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nInternational Energy Agency (2025). Energy and AI.\nKaplan, J., et al. (2020). Scaling laws for neural language models. arXiv:2001.08361.\nMETR (2025). Measuring AI ability to complete long tasks.\nPerrigo, B. (2023). OpenAI used Kenyan workers on less than $2 per hour to make ChatGPT less toxic. TIME.\nUK Government (2023). Frontier AI: Capabilities and Risks (discussion paper)."
+  },
+  {
+    "objectID": "slides/slides-09-01.html#journal-writing",
+    "href": "slides/slides-09-01.html#journal-writing",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Journal Writing",
+    "text": "Journal Writing\nReflect on what you liked and disliked about this lecture, what you learned, and what you wished you’d learned.\n\nWhat you learned from the lecture and discussion – this can be something that surprised you, something you had not considered before, a new way of thinking about something\nWhat you wish you’d learned from the discussion – this can be questions you still have and questions you would like to explore further\nAnything you liked or disliked"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#qa-10-minutes",
+    "href": "slides/slides-09-02.html#qa-10-minutes",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Q&A (10 minutes)",
+    "text": "Q&A (10 minutes)\nQ&A about ethics, computing, and logistics of the course.\nNo question is too silly, naive, controversial, basic, or advanced."
+  },
+  {
+    "objectID": "slides/slides-09-02.html#warm-up",
+    "href": "slides/slides-09-02.html#warm-up",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Warm-up",
+    "text": "Warm-up\nBefore we start, answer in your journal:\n\nWhat language(s) do you speak at home? With your grandparents?\nHave you ever used a voice assistant, auto-captions, or a chatbot in a language other than English? How well did it work?\nIf a company offered to buy recordings of your family speaking, would you sell them? Why or why not?"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#from-last-class",
+    "href": "slides/slides-09-02.html#from-last-class",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "From last class",
+    "text": "From last class\nLast class we asked what frontier AI is, and looked at its promises and risks:\n\nA few well-funded labs push the frontier through scale (compute, data, parameters)\nRisks include malicious use, malfunctions, and systemic risks (concentration of power, hidden labor, environmental costs)\n\nToday we ask:\n\nWho is served by frontier AI, and who is left out?\nCan communities build AI on their own terms?\nAre there other frontiers worth pursuing?"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#whose-frontier",
+    "href": "slides/slides-09-02.html#whose-frontier",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Whose frontier?",
+    "text": "Whose frontier?\nThe word “frontier” has a history.\n\nIn the U.S., the frontier was the moving edge of settler expansion, often imagined as “empty” land, ignoring the Indigenous peoples who already lived there\nScholars of data colonialism (Couldry & Mejias, 2019) argue that today’s data extraction follows a similar logic: human life is treated as a raw resource free for the taking\nRecall from the Commons module: models trained on the commons are often sold as closed products\n\nDiscussion: Who is the “frontier” moving toward? Whose land, language, and data is it moving into?"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#the-language-gap",
+    "href": "slides/slides-09-02.html#the-language-gap",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "The language gap",
+    "text": "The language gap\n\nThere are more than 7,000 languages in the world, and about 40% are endangered (Ethnologue)\nMost AI training data is in a handful of languages, with English dominating the web and training datasets\nJoshi et al. (2020) found that the vast majority of the world’s languages are “left behind” in NLP research, with little or no labeled data\nLanguage models perform worse on lower-resource languages, and safety measures can be weaker in them (Yong et al., 2023 showed that translating harmful requests into low-resource languages could bypass safety filters)"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#two-ways-to-be-harmed",
+    "href": "slides/slides-09-02.html#two-ways-to-be-harmed",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Two ways to be harmed",
+    "text": "Two ways to be harmed\nCommunities whose languages are not served by AI can be harmed in two opposite ways:\n\nExclusion: no captions, no voice assistants, no translation, worse access to services that become AI-mediated (health, government, education)\nExtraction: their language data is scraped, used to train a company’s model, and sold back to them, without consent, control, or benefit\n\nIs the answer simply “more data from more languages”? Or does it matter who collects it, who controls it, and who benefits?"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#te-reo-māori",
+    "href": "slides/slides-09-02.html#te-reo-māori",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Te reo Māori",
+    "text": "Te reo Māori\n\nTe reo Māori is the language of the Māori, the Indigenous people of Aotearoa New Zealand\nThrough colonization and assimilation policies, the language was suppressed. The Native Schools Act (1867) required instruction in English, and generations of children were punished for speaking Māori at school\nBy the 1970s, very few Māori children were growing up as native speakers, and the language was at serious risk\nMāori-led revitalization movements (Kōhanga Reo language nests, Kura Kaupapa Māori schools, Māori radio) pushed back. Te reo Māori became an official language with the Māori Language Act 1987"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#te-hiku-media",
+    "href": "slides/slides-09-02.html#te-hiku-media",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Te Hiku Media",
+    "text": "Te Hiku Media\n\nTe Hiku Media is a Māori-led, non-profit media organization in the Far North of Aotearoa New Zealand, run on behalf of local iwi (tribes)\nIts radio station has broadcast in te reo Māori for over 30 years, building an archive of recordings of native speakers, many of whom have since passed away\nProblem: transcribing hours of recordings by hand is slow, and existing speech recognition tools did not work for te reo Māori\nTheir decision: build their own speech recognition, with the community, rather than wait for (or sell to) big tech"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#building-the-model",
+    "href": "slides/slides-09-02.html#building-the-model",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Building the model",
+    "text": "Building the model\n\nCommunity data collection: in 2018, Te Hiku ran a campaign asking people across the country to record themselves reading sentences in te reo Māori. They collected more than 300 hours of labeled speech in about 10 days (Mahelona et al., NeurIPS 2020)\nMotivation came from community connection (iwi, schools, and families competing in teams), not payment\nFirst model: built using open-source speech recognition (Mozilla’s DeepSpeech), later with NVIDIA NeMo\nResult: a speech recognition model that transcribes te reo Māori with about 92% accuracy, now part of their Papa Reo language platform (NVIDIA, 2023)"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#data-sovereignty",
+    "href": "slides/slides-09-02.html#data-sovereignty",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Data sovereignty",
+    "text": "Data sovereignty\nWhat makes this project stand out is not only the technology, it is who controls the data.\n\nTe Hiku refused offers to sell or hand over their data to large companies, arguing that a community’s language data should not be used to build products that are sold back to that community\nMāori data sovereignty: data about Māori should be subject to Māori governance (Te Mana Raraunga, Māori Data Sovereignty Network)\nKaitiakitanga: guardianship. Te Hiku sees itself not as the owner of the data but as its kaitiaki (guardian), entrusted by the community\n\n\n“In the digital world, data is like land.” – Peter-Lucas Jones, CEO of Te Hiku Media, named to the TIME100 AI list in 2024 (Te Ao News, 2024)\n\nTheir model is now used by Radio New Zealand and the New Zealand Qualifications Authority."
+  },
+  {
+    "objectID": "slides/slides-09-02.html#the-kaitiakitanga-license",
+    "href": "slides/slides-09-02.html#the-kaitiakitanga-license",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "The Kaitiakitanga License",
+    "text": "The Kaitiakitanga License\nTe Hiku created the Kaitiakitanga License to govern access to its data and models (Mahelona et al., 2020):\n\nData is shared with partners under agreements that keep control with the community (the haukāinga, the people of the land)\nUses that surveil, discriminate, or violate human rights are prohibited (ITU, 2021)\nBenefits from the data should return to the people it came from\n\nConnect to the Commons module:\n\nIs this “open source”? Recall the Hippocratic License and freedom 0 (“for any purpose”)\nNo license = all rights reserved. A fully open license would let anyone, including large companies, take the data. Te Hiku chose a third path"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#group-discussion-te-hiku-and-ostrom",
+    "href": "slides/slides-09-02.html#group-discussion-te-hiku-and-ostrom",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Group discussion: Te Hiku and Ostrom",
+    "text": "Group discussion: Te Hiku and Ostrom\nRecall Ostrom’s design principles for long-lasting commons:\n\nClear boundaries (who can use the resource)\nRules fit local conditions, and those affected can participate in changing them\nMonitoring and graduated sanctions for rule breakers\nAccessible ways to resolve conflicts\n\nDiscuss:\n\nWhich of these principles can you find in Te Hiku’s approach?\nHow is the Kaitiakitanga License different from both proprietary and open-source approaches?\nWhat are the trade-offs? (e.g., Could restricting access slow down the spread of tools that would help other speakers?)"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#care-principles",
+    "href": "slides/slides-09-02.html#care-principles",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "CARE principles",
+    "text": "CARE principles\nThe CARE Principles for Indigenous Data Governance (Global Indigenous Data Alliance, 2019) complement the FAIR principles (Findable, Accessible, Interoperable, Reusable) used in open science:\n\nCollective benefit: data ecosystems should be designed so Indigenous peoples benefit\nAuthority to control: Indigenous peoples’ rights and interests in their data must be recognized, and their authority to govern it respected\nResponsibility: those working with the data must show how it supports self-determination and collective benefit\nEthics: Indigenous peoples’ rights and wellbeing should be the main concern at all stages of the data life cycle\n\n“Be FAIR and CARE”: open data is not automatically just data."
+  },
+  {
+    "objectID": "slides/slides-09-02.html#other-community-led-projects",
+    "href": "slides/slides-09-02.html#other-community-led-projects",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Other community-led projects",
+    "text": "Other community-led projects\n\nMasakhane: a grassroots research community building NLP for African languages, by Africans\nMozilla Common Voice: a crowdsourced, openly licensed voice dataset in over 100 languages, contributed by volunteers\nLelapa AI: a South African company building language models for African languages\nAya (Cohere For AI, 2024): an open multilingual model built with over 3,000 researchers in 119 countries, covering over 100 languages\n\nCompare with the frontier model approach: bigger, more general, built by a few. These projects are often smaller, specific, and built with communities."
+  },
+  {
+    "objectID": "slides/slides-09-02.html#redefining-the-frontier",
+    "href": "slides/slides-09-02.html#redefining-the-frontier",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Redefining the frontier",
+    "text": "Redefining the frontier\nWhat if “frontier” meant something other than “largest model”?\n\n\n\n\n\n\n\n\n\nScale frontier\nCommunity frontier\n\n\n\n\nGoal\nGeneral capability, AGI\nSpecific needs of a community\n\n\nData\nScraped at scale, often without consent\nContributed with consent, governed collectively\n\n\nBuilt by\nA few large labs\nCommunities, local organizations, researchers\n\n\nSuccess measured by\nBenchmarks, capabilities\nCommunity benefit, language revitalization, self-determination\n\n\nCosts\nEnormous compute, energy, water\nSmaller models, local infrastructure\n\n\n\nIs this a real alternative, or can the two coexist? Can a community frontier survive when frontier models offer “good enough” Māori for free?"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#discussion-ethics-frameworks",
+    "href": "slides/slides-09-02.html#discussion-ethics-frameworks",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Discussion: Ethics frameworks",
+    "text": "Discussion: Ethics frameworks\n\nConsequentialism: A large company’s model could reach more te reo speakers faster. Does that outweigh concerns about consent and control?\nDeontology: Do communities have a right to control data about their language and culture, regardless of the benefits others could get from it?\nContractualism: Could a principle that allows scraping Indigenous language data without consent be reasonably rejected by those affected?\nPolitical economy / data colonialism: Who captures the value of language data? What does it mean that the same languages once suppressed by colonial governments are now valuable training data?"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#group-activity-design-a-hopeful-project",
+    "href": "slides/slides-09-02.html#group-activity-design-a-hopeful-project",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Group Activity: Design a hopeful project",
+    "text": "Group Activity: Design a hopeful project\nIn groups, design a community-centered AI project for a community you know (your hometown, a language you speak, a cultural or student group, a disability community, a group of workers…).\n\nNeed: What problem does the community itself want solved?\nData: What data is needed? Who contributes it, with what consent?\nGovernance: Who controls the data and model? What uses are not allowed? (Write one license clause)\nBenefit: How do benefits return to the community?\nRisk: What could go wrong? What would make you stop the project?\n\nShare with the class: how does your project differ from a frontier AI approach?"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#references-and-further-readings",
+    "href": "slides/slides-09-02.html#references-and-further-readings",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nCarroll, S. R., et al. (2020). The CARE principles for Indigenous data governance. Data Science Journal, 19(1), 43.\nCouldry, N., & Mejias, U. A. (2019). The Costs of Connection: How Data Is Colonizing Human Life and Appropriating It for Capitalism. Stanford University Press.\nGlobal Indigenous Data Alliance (2019). CARE Principles for Indigenous Data Governance.\nJoshi, P., Santy, S., Budhiraja, A., Bali, K., & Choudhury, M. (2020). The state and fate of linguistic diversity and inclusion in the NLP world. ACL 2020.\nMahelona, K., Jones, P.-L., et al. (2020). Indigenous ASR: Recognising more than speech. NeurIPS 2020 keynote."
+  },
+  {
+    "objectID": "slides/slides-09-02.html#references-and-further-readings-1",
+    "href": "slides/slides-09-02.html#references-and-further-readings-1",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nNVIDIA (2023). Māori speech AI model helps preserve and promote New Zealand Indigenous language.\nNekoto, W., et al. (2020). Participatory research for low-resourced machine translation: A case study in African languages. Findings of EMNLP 2020.\nTe Hiku Media.\nTe Mana Raraunga, Māori Data Sovereignty Network.\nYong, Z.-X., Menghini, C., & Bach, S. H. (2023). Low-resource languages jailbreak GPT-4. arXiv:2310.02446."
+  },
+  {
+    "objectID": "slides/slides-09-02.html#journal-writing",
+    "href": "slides/slides-09-02.html#journal-writing",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Journal Writing",
+    "text": "Journal Writing\nReflect on what you liked and disliked about this lecture, what you learned, and what you wished you’d learned.\n\nWhat you learned from the lecture and discussion – this can be something that surprised you, something you had not considered before, a new way of thinking about something\nWhat you wish you’d learned from the discussion – this can be questions you still have and questions you would like to explore further\nAnything you liked or disliked"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#qa-10-minutes",
+    "href": "slides/slides-10-01.html#qa-10-minutes",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Q&A (10 minutes)",
+    "text": "Q&A (10 minutes)\nQ&A about ethics, computing, and logistics of the course.\nNo question is too silly, naive, controversial, basic, or advanced."
+  },
+  {
+    "objectID": "slides/slides-10-01.html#warm-up",
+    "href": "slides/slides-10-01.html#warm-up",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Warm-up",
+    "text": "Warm-up\nBefore we start, answer in your journal:\n\nImagine it is your first year at your first job. Your manager asks you to implement a feature you think will harm users. What do you do first?\nWhat would make it hard for you to say no (money, visa status, student loans, team, reputation, career)?\nWho would you talk to?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#from-past-to-present",
+    "href": "slides/slides-10-01.html#from-past-to-present",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "From past to present",
+    "text": "From past to present\nAll semester we have analyzed systems: their histories, their biases, the data they collect, who owns them, and who governs them.\nThis module turns the lens on you, as the person who will design, build, test, deploy, and maintain those systems:\n\nWhat responsibilities do computing professionals have, and to whom?\nWhat do professional codes ask of us, and what are their limits?\nWhat can you do when your job and your ethics conflict?\nWhat will you refuse to build? (next class)"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#is-computing-a-profession",
+    "href": "slides/slides-10-01.html#is-computing-a-profession",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Is computing a profession?",
+    "text": "Is computing a profession?\nTraditional professions (medicine, law, civil engineering) share some features:\n\nSpecialized knowledge that the public cannot easily evaluate\nA code of ethics and a duty to the public, not only to the client or employer\nLicensing and the possibility of losing the license for misconduct\n\nIn the U.S., most software developers need no license. A civil engineer who signs off on an unsafe bridge can lose their license; a software engineer who ships unsafe code usually cannot.\nDiscussion: Should software engineers who build safety-critical or high-stakes systems (medical devices, cars, credit, criminal justice, frontier AI) be licensed?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#recall-barriers-to-accountability",
+    "href": "slides/slides-10-01.html#recall-barriers-to-accountability",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Recall: barriers to accountability",
+    "text": "Recall: barriers to accountability\nFrom our Ariane 5 case, Nissenbaum (1996) identified four barriers to accountability in computing:\n\nThe problem of many hands: so many people contribute that no one feels responsible\nThe problem of bugs: treating software errors as inevitable\nBlaming the computer: “the computer did it”\nOwnership without liability: vendors disclaim responsibility\n\nToday’s question: what does each barrier look like from the inside, when you are one of the many hands?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#case-volkswagen-dieselgate",
+    "href": "slides/slides-10-01.html#case-volkswagen-dieselgate",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Case: Volkswagen “Dieselgate”",
+    "text": "Case: Volkswagen “Dieselgate”\n\nFrom 2009 to 2015, Volkswagen sold about 11 million diesel cars worldwide with defeat device software: the code detected when the car was being tested for emissions and turned on full pollution controls only during the test\nOn the road, the cars emitted up to 40 times the legal limit of nitrogen oxides\nDiscovered by researchers at West Virginia University, working with the International Council on Clean Transportation (2014)\nVW paid more than $30 billion in fines, settlements, and recalls\nJames Liang, a VW engineer who helped develop the software, was sentenced to 40 months in U.S. federal prison (2017). At sentencing, the judge said the engineer’s loyalty to his employer did not excuse his actions"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#discussion-dieselgate",
+    "href": "slides/slides-10-01.html#discussion-dieselgate",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Discussion: Dieselgate",
+    "text": "Discussion: Dieselgate\n\nLiang said he was following instructions from his superiors. Is “I was just doing my job” ever a valid defense?\nThe defeat device was a few lines of code inside a large system built by many people. Who else is responsible?\nWhat would you have needed (information, protection, support) to refuse?\nRecall the audit module: an external audit by university researchers found what internal processes did not. What does that tell us?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#codes-of-ethics",
+    "href": "slides/slides-10-01.html#codes-of-ethics",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Codes of ethics",
+    "text": "Codes of ethics\n\nACM Code of Ethics and Professional Conduct (2018)\nIEEE Code of Ethics\nSoftware Engineering Code of Ethics and Professional Practice (ACM/IEEE-CS, 1999): eight principles, ordered starting with the Public, then Client and Employer, Product, Judgment, Management, Profession, Colleagues, Self\n\n\n“Software engineers shall act consistently with the public interest.” (Principle 1)\n\nNotice the order: the public comes before the employer."
+  },
+  {
+    "objectID": "slides/slides-10-01.html#the-acm-code",
+    "href": "slides/slides-10-01.html#the-acm-code",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "The ACM Code",
+    "text": "The ACM Code\nSelected principles from the ACM Code:\n\n1.1 Contribute to society and to human well-being, acknowledging that all people are stakeholders in computing\n1.2 Avoid harm. “A computing professional has an additional obligation to report any signs of system risks that might result in harm”\n1.4 Be fair and take action not to discriminate\n2.3 Know and respect existing rules pertaining to professional work. “Rules that are judged unethical should be challenged”\n2.5 Give comprehensive and thorough evaluations of computer systems and their impacts, including analysis of possible risks\n3.1 Ensure that the public good is the central concern during all professional computing work"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#limits-of-codes",
+    "href": "slides/slides-10-01.html#limits-of-codes",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Limits of codes",
+    "text": "Limits of codes\n\nNo enforcement: ACM can expel members, but you do not need to be an ACM member to work in computing\nVague: “avoid harm” does not tell you what to do when harms and benefits conflict, or when harm to some users benefits others\nIndividual focus: codes speak to individuals, but many decisions are made by organizations, and individuals have limited power\nWho wrote them? Codes reflect the views of professional associations, not necessarily of the people affected by technology\n\nDiscussion: If codes are not enforced, what are they for?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#exit-voice-loyalty",
+    "href": "slides/slides-10-01.html#exit-voice-loyalty",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Exit, voice, loyalty",
+    "text": "Exit, voice, loyalty\nEconomist Albert Hirschman (1970) described the options available to members of an organization that is going in a bad direction:\n\nVoice: speak up and try to change things from inside\nExit: leave (quit, transfer, refuse the project)\nLoyalty: stay and go along, hoping things improve\n\nA ladder of options, from less to more costly:\n\nAsk questions and document concerns in writing\nRaise concerns with your manager, the team, ethics/legal/compliance channels\nRefuse a specific task\nOrganize collectively with coworkers\nBlow the whistle: report to regulators, journalists, or the public\nResign (quietly or publicly)"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#whistleblowing",
+    "href": "slides/slides-10-01.html#whistleblowing",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Whistleblowing",
+    "text": "Whistleblowing\nWhistleblowing: disclosing information about wrongdoing in an organization to people or authorities who can act on it.\nPhilosopher Richard De George (1981) proposed criteria for when whistleblowing is permitted:\n\nThe product or policy will cause serious harm to the public\nYou have reported the concern to your immediate supervisor\nYou have exhausted internal channels\n\nAnd when it becomes obligatory, if additionally:\n\nYou have documented evidence that would convince a reasonable, impartial observer\nYou have good reason to believe that going public will prevent the harm\n\nCritique: these criteria put a heavy burden on the individual. What if internal channels are retaliatory?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#speaking-up-in-tech",
+    "href": "slides/slides-10-01.html#speaking-up-in-tech",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Speaking up in tech",
+    "text": "Speaking up in tech\n\nFrances Haugen (2021): a Facebook product manager who disclosed internal research showing the company knew about harms of its platforms (recall our disinformation discussion)\nTimnit Gebru (2020): co-lead of Google’s Ethical AI team, who left Google (she says she was fired; Google said she resigned) after a dispute over the “Stochastic Parrots” paper on risks of large language models\n“A Right to Warn about Advanced AI” (2024): current and former employees of frontier AI labs called on companies not to enforce agreements that prevent criticism and to support anonymous reporting of risks\nLegal protections: U.S. law protects some whistleblowers (e.g., for securities fraud). California’s SB 53 (2025) added protections for employees of frontier AI developers who report catastrophic risks"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#who-can-afford-to-speak-up",
+    "href": "slides/slides-10-01.html#who-can-afford-to-speak-up",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Who can afford to speak up?",
+    "text": "Who can afford to speak up?\nThe cost of voice and exit is not equal:\n\nWorkers on H-1B visas can lose their legal status if they lose their job\nContractors and gig workers have fewer protections than full-time employees\nPeople with student debt, dependents, or from groups already underrepresented in tech face higher risks\nNon-disclosure and non-disparagement agreements can make speaking up legally risky\n\nCollective action spreads the risk: unions (e.g., the Alphabet Workers Union, founded 2021), open letters, and petitions.\nDiscussion: Is it fair to expect individual engineers to be the last line of defense?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#discussion-ethics-frameworks",
+    "href": "slides/slides-10-01.html#discussion-ethics-frameworks",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Discussion: Ethics frameworks",
+    "text": "Discussion: Ethics frameworks\n\nConsequentialism: When does speaking up do more good than harm, including harm to yourself, your coworkers, and your ability to change things later?\nDeontology: Do you have a duty to the public that overrides your duty to your employer (recall Principle 1 of the Software Engineering Code)?\nVirtue ethics: What kind of engineer do you want to become? What habits (asking questions, documenting, saying no to small things) build that character?\nContractualism: Could you justify your decision to the people affected by the system you are building?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#group-activity-the-ladder",
+    "href": "slides/slides-10-01.html#group-activity-the-ladder",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Group Activity: The ladder",
+    "text": "Group Activity: The ladder\nIn groups, for each scenario decide which step(s) of the ladder you would take and why. Identify which ACM principles apply.\n\nYou are a junior developer. A product manager asks you to make the “cancel subscription” button harder to find to reduce cancellations\nYour team’s hiring model ranks women lower for engineering roles. When you raise it, your manager says “the model is just reflecting the data, ship it”\nYou discover your company’s app sends users’ precise location to a data broker, which is not mentioned in the privacy policy\nYou work at an AI lab. You believe a model about to be released has dangerous capabilities that were not reported in its system card"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#references-and-further-readings",
+    "href": "slides/slides-10-01.html#references-and-further-readings",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nACM (2018). ACM Code of Ethics and Professional Conduct.\nACM/IEEE-CS (1999). Software Engineering Code of Ethics and Professional Practice.\nDe George, R. T. (1981). Ethical responsibilities of engineers in large organizations: The Pinto case. Business & Professional Ethics Journal, 1(1), 1–14.\nHirschman, A. O. (1970). Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States. Harvard University Press.\nNissenbaum, H. (1996). Accountability in a computerized society. Science and Engineering Ethics, 2(1), 25–42."
+  },
+  {
+    "objectID": "slides/slides-10-01.html#references-and-further-readings-1",
+    "href": "slides/slides-10-01.html#references-and-further-readings-1",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nA Right to Warn about Advanced Artificial Intelligence (2024).\nCalifornia SB 53 (2025). Transparency in Frontier Artificial Intelligence Act.\nU.S. Department of Justice (2017). Volkswagen engineer sentenced for his role in conspiracy to cheat U.S. emissions tests."
+  },
+  {
+    "objectID": "slides/slides-10-01.html#journal-writing",
+    "href": "slides/slides-10-01.html#journal-writing",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Journal Writing",
+    "text": "Journal Writing\nReflect on what you liked and disliked about this lecture, what you learned, and what you wished you’d learned.\n\nWhat you learned from the lecture and discussion – this can be something that surprised you, something you had not considered before, a new way of thinking about something\nWhat you wish you’d learned from the discussion – this can be questions you still have and questions you would like to explore further\nAnything you liked or disliked"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#qa-10-minutes",
+    "href": "slides/slides-10-02.html#qa-10-minutes",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Q&A (10 minutes)",
+    "text": "Q&A (10 minutes)\nQ&A about ethics, computing, and logistics of the course.\nNo question is too silly, naive, controversial, basic, or advanced."
+  },
+  {
+    "objectID": "slides/slides-10-02.html#warm-up",
+    "href": "slides/slides-10-02.html#warm-up",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Warm-up",
+    "text": "Warm-up\nBefore we start, answer in your journal:\n\nIs there any technology you would never work on, no matter the salary? Why?\nIs there any technology you would work on only under certain conditions? What conditions?\nDid your answers change since the beginning of the semester?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#from-last-class",
+    "href": "slides/slides-10-02.html#from-last-class",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "From last class",
+    "text": "From last class\nLast class we looked at:\n\nThe barriers to accountability when you are one of many hands\nWhat professional codes ask of us, and their limits\nThe ladder of voice and exit: asking questions, raising concerns, refusing, organizing, whistleblowing, resigning\nWho can afford to speak up\n\nToday we focus on refusal:\n\nWhat does it look like when tech workers refuse to build something?\nDoes refusal work?\nWhere are your red lines, and how will you keep them?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#case-never-again-pledge-2016",
+    "href": "slides/slides-10-02.html#case-never-again-pledge-2016",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Case: Never Again pledge (2016)",
+    "text": "Case: Never Again pledge (2016)\n\nIn December 2016, after proposals for a registry of Muslims in the U.S., thousands of tech workers signed the Never Again pledge\nSigners pledged to refuse to help build databases that identify people by race, religion, or national origin for government targeting\nThe pledge explicitly referenced history: IBM’s punch card technology had been used to organize census data in Nazi Germany (Black, 2001)\n\n\n“We refuse to participate in the creation of databases of identifying information for the United States government to target individuals based on race, religion, or national origin.”\n\nConnect to the past: our privacy and surveillance module. Why is it easier to refuse before a system is built than after?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#case-google-and-project-maven-2018",
+    "href": "slides/slides-10-02.html#case-google-and-project-maven-2018",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Case: Google and Project Maven (2018)",
+    "text": "Case: Google and Project Maven (2018)\n\nProject Maven: a U.S. Department of Defense project using AI to analyze drone surveillance footage. Google had a contract to provide AI tools\nAbout 4,000 Google employees signed a letter stating “Google should not be in the business of war,” and about a dozen resigned\nIn June 2018, Google announced it would not renew the contract, and published its AI Principles, including a pledge not to design AI for weapons or for surveillance “violating internationally accepted norms”\nIn February 2025, Google removed that pledge from its AI principles, citing global competition and national security\n\nDiscussion: Did the refusal work? For how long? What happens to a company commitment when leadership or circumstances change?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#refusal-has-costs",
+    "href": "slides/slides-10-02.html#refusal-has-costs",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Refusal has costs",
+    "text": "Refusal has costs\n\nWorker organizing around company contracts with militaries, governments, and immigration enforcement has continued across Microsoft, Amazon, Salesforce, and Google since 2018\nIn April 2024, Google fired about 50 employees after sit-in protests over Project Nimbus, a cloud computing contract with the Israeli government. Google said the protests disrupted work and violated company policy\nRefusal can lead to job loss, and companies may simply give the work to someone else, or to another company\n\nDiscussion:\n\nIf someone else will build it anyway, does your refusal matter?\nWhat is the difference between refusing as an individual and refusing collectively?\nWhere is the line between legitimate protest and disrupting your employer?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#arguments-about-refusal",
+    "href": "slides/slides-10-02.html#arguments-about-refusal",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Arguments about refusal",
+    "text": "Arguments about refusal\n\n\n\n\n\n\n\nArgument\nResponse\n\n\n\n\n“If I don’t build it, someone else will.”\nMaybe, but it may be built later, worse, or not at all. And you are responsible for your actions\n\n\n“It’s better to be inside and change it from within.”\nSometimes true. How will you know when voice has failed? What is your exit condition?\n\n\n“Technology is neutral, it’s how people use it.”\nLangdon Winner (“Do Artifacts Have Politics?”, 1980) argues that some designs embed choices about power and make some uses much more likely\n\n\n“I’m just an engineer, it’s not my decision.”\nRecall the many hands problem and Dieselgate\n\n\n“Refusing is a privilege.”\nTrue, and that is why collective action and legal protections matter"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#refusal-as-design-practice",
+    "href": "slides/slides-10-02.html#refusal-as-design-practice",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Refusal as design practice",
+    "text": "Refusal as design practice\nRefusal is not only saying “no.” It can also be generative:\n\nThe Feminist Data Manifest-No (2019) pairs each refusal with a commitment to something else (“We refuse… We commit…”)\nRecall the Te Hiku Media case: refusing to sell their language data made room for community-governed technology\nRecall the algorithmic justice module: some systems should be constrained or not built at all, and the alternative might be a non-technical solution\nRefusal can be partial: “I will build this, but only with an audit, opt-in consent, a kill switch, or without this feature”"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#red-lines-vs.-conditions",
+    "href": "slides/slides-10-02.html#red-lines-vs.-conditions",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Red lines vs. conditions",
+    "text": "Red lines vs. conditions\n\n\n\n\n\n\n\n\n\nRed line\nConditions\n\n\n\n\nMeaning\nI will not do this, under any circumstances\nI will do this only if…\n\n\nExample\n“I will not build systems designed to target people based on religion”\n“I will build a facial recognition feature only with opt-in consent and an independent bias audit”\n\n\nRisk\nCan be too broad to apply in practice\nConditions can be slowly eroded (“just this once”)\n\n\n\nWhy decide in advance? In the moment, pressure and rationalization are strong. Writing your commitments down and sharing them with others makes them harder to quietly drop."
+  },
+  {
+    "objectID": "slides/slides-10-02.html#slippery-slopes",
+    "href": "slides/slides-10-02.html#slippery-slopes",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Slippery slopes",
+    "text": "Slippery slopes\nMost unethical systems are not built in a single dramatic decision, but in many small steps:\n\n“It’s just a prototype”\n“We’ll add privacy controls later”\n“Legal says it’s allowed”\n“Everyone in the industry does this”\n“The metric went up”\n\nDiscussion: What are warning signs in a project that you should pause and ask questions? Think back to the cases we studied this semester (Horizon, Robodebt, COMPAS, Dieselgate, Maven…)."
+  },
+  {
+    "objectID": "slides/slides-10-02.html#group-activity-red-lines",
+    "href": "slides/slides-10-02.html#group-activity-red-lines",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Group Activity: Red lines",
+    "text": "Group Activity: Red lines\nPart 1 (individually, 10 minutes): write your list:\n\nTwo red lines: things you will not build or do\nTwo conditional commitments: things you would build only if certain conditions are met\nOne warning sign that would make you pause and ask questions\nOne person or group you would go to for support\n\nPart 2 (groups, 15 minutes): share and compare.\n\nWhere do your red lines overlap? Where do they differ, and why (values, positionality, frameworks)?\nPick one red line and stress test it: what would make it hard to keep (money, promotion, visa, team pressure, “someone else will do it”)?\nWhat support (from coworkers, unions, laws, professional organizations) would help you keep it?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#discussion-ethics-frameworks",
+    "href": "slides/slides-10-02.html#discussion-ethics-frameworks",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Discussion: Ethics frameworks",
+    "text": "Discussion: Ethics frameworks\n\nConsequentialism: If refusal does not stop a system from being built, is it still the right thing to do?\nDeontology: Are there things that are wrong to build regardless of the consequences?\nVirtue ethics: What does integrity mean for a computing professional?\nDigital humanism: How can you keep humans at the center of the systems you build?\nYour own framework (from Paper 1): what does it say about your red lines?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#connection-to-paper-3",
+    "href": "slides/slides-10-02.html#connection-to-paper-3",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Connection to Paper 3",
+    "text": "Connection to Paper 3\nIn your reflection paper, you will articulate a forward-looking professional commitment: how you intend to act as someone who will design, build, deploy, or govern computing systems.\nToday’s red lines activity is a starting point:\n\nLook back at your positionality (Paper 0) and your ethics framework (Paper 1). Do your red lines follow from them?\nUse specific cases, readings, and journal entries from the semester as evidence for how you got there\nBe concrete: “I will be ethical” is not a commitment. “I will ask for a bias audit before deploying any model that makes decisions about people” is"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#references-and-further-readings",
+    "href": "slides/slides-10-02.html#references-and-further-readings",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nBlack, E. (2001). IBM and the Holocaust. Crown.\nCifor, M., Garcia, P., Cowan, T. L., Rault, J., Sutherland, T., Chan, A., Rode, J., Hoffmann, A. L., Salehi, N., & Nakamura, L. (2019). Feminist Data Manifest-No.\nGoogle (2018). AI at Google: Our principles.\nNever Again pledge (2016).\nTarnoff, B., & Weigel, M. (Eds.). (2020). Voices from the Valley: Tech Workers Talk About What They Do—and How They Do It. FSG Originals x Logic.\nWinner, L. (1980). Do artifacts have politics? Daedalus, 109(1), 121–136."
+  },
+  {
+    "objectID": "slides/slides-10-02.html#journal-writing",
+    "href": "slides/slides-10-02.html#journal-writing",
+    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "section": "Journal Writing",
+    "text": "Journal Writing\nReflect on what you liked and disliked about this lecture, what you learned, and what you wished you’d learned.\n\nWhat you learned from the lecture and discussion – this can be something that surprised you, something you had not considered before, a new way of thinking about something\nWhat you wish you’d learned from the discussion – this can be questions you still have and questions you would like to explore further\nAnything you liked or disliked"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#discussion",
+    "href": "slides/slides-09-01.html#discussion",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Discussion",
+    "text": "Discussion\n\nWhat do you use AI agents for? How does your use differ from the average AI-tool user?\nWhat does automation bias and errors of omission and commision look like when the system is not giving a recommendation but acting on its own?"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#statement-on-ai-extinction-risk-2023",
+    "href": "slides/slides-09-01.html#statement-on-ai-extinction-risk-2023",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Statement on AI Extinction Risk (2023)",
+    "text": "Statement on AI Extinction Risk (2023)\nSigned by hundreds of AI researchers and the heads of major AI labs:\n\nMitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.\n\nCritiques:\n\nFocus on speculative future harms can distract from documented present harms\nIt can position the labs themselves as the only ones able to save us from what they are building\nOthers respond that preparing for low-probability, high-impact risks is what responsible engineers do"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#frontier-safety",
+    "href": "slides/slides-09-01.html#frontier-safety",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Frontier “safety”",
+    "text": "Frontier “safety”\n\nDoomers vs. Zoomers: Doomers focus on existential risk, Zoomers are excited and want to hit the gas pedal, full speed ahead.\n\nWhat is California’s AI safety law?: “In the absence of federal action, California has become the test bed for frontier model governance.”\nFrontier safety frameworks: voluntary company policies that commit to safeguards when models reach capability thresholds (e.g., Anthropic’s Responsible Scaling Policy, OpenAI’s Preparedness Framework, Google DeepMind’s Frontier Safety Framework)"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#group-activity-risks-and-benefits",
+    "href": "slides/slides-09-01.html#group-activity-risks-and-benefits",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Group Activity: Risks and benefits",
+    "text": "Group Activity: Risks and benefits\nHere are some frontier AI capabilities:\n\nAn AI agent that can independently use your computer and accounts to complete tasks\nA voice model that can clone anyone’s voice from a 10-second clip\nA model that can find and exploit software vulnerabilities\nAn AI tutor that can teach any subject to any student\n\nFor each capability, what are:\n\nTwo benefits and who receives them\nTwo risks (one present harm, one future risk) and who bears them\nOne safeguard, and who should be responsible for it (developer, deployer, government, users, community)"
+  },
+  {
+    "objectID": "slides/slides-09-01.html#agents",
+    "href": "slides/slides-09-01.html#agents",
+    "title": "Frontier AI: Capabilities, Promises, and Risks",
+    "section": "Agents",
+    "text": "Agents\nGeneral-purpose AI has moved from chatbots (answer a question) to agents (take actions over many steps):\n\nMETR (2025) measured the length of software tasks (in human time) that AI agents can complete, and found that this “time horizon” has been doubling roughly every 7 months. “[…] in under a decade, we will see AI agents that can independently complete a large fraction of software tasks that currently take humans days or weeks”\nThe International AI Safety Report (2026) found progress has been strongest in mathematics, coding, and autonomous operation, while evidence about risks emerges much more slowly than capabilities. “Most risk management initiatives remain voluntary, but a few jurisdictions are beginning to formalise some practices as legal requirements.”\nMarket is also reacting, United Airlines banned AI Bots from booking flights. They claim that “sharing account credentials with personal, third-party, AI assistants can expose sensitive information”"
+  },
+  {
+    "objectID": "index.html#slides-4",
+    "href": "index.html#slides-4",
+    "title": "CSCI 3921W - Social, Legal, and Ethical Issues in Computing",
+    "section": "Slides",
+    "text": "Slides\n\nFrontier AI: Capabilities, Promises, and Risks"
   }
 ]
