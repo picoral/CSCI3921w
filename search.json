@@ -4862,7 +4862,7 @@
     "href": "slides/slides-09-02.html#from-last-class",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "From last class",
-    "text": "From last class\nLast class we asked what frontier AI is, and looked at its promises and risks:\n\nA few well-funded labs push the frontier through scale (compute, data, parameters)\nRisks include malicious use, malfunctions, and systemic risks (concentration of power, hidden labor, environmental costs)\n\nToday we ask:\n\nWho is served by frontier AI, and who is left out?\nCan communities build AI on their own terms?\nAre there other frontiers worth pursuing?"
+    "text": "From last class\nLast class we asked what frontier AI is, and looked at its promises and risks:\n\nA few well-funded labs push the frontier through scale (computing, data, infrastructure)\nRisks include concentration of power, hidden labor, environmental costs\n\nToday we ask:\n\nWho is served by frontier AI, and who is left out?\nCan communities build AI on their own terms?\nAre there other frontiers worth pursuing?"
   },
   {
     "objectID": "slides/slides-09-02.html#whose-frontier",
@@ -4876,7 +4876,7 @@
     "href": "slides/slides-09-02.html#the-language-gap",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "The language gap",
-    "text": "The language gap\n\nThere are more than 7,000 languages in the world, and about 40% are endangered (Ethnologue)\nMost AI training data is in a handful of languages, with English dominating the web and training datasets\nJoshi et al. (2020) found that the vast majority of the world’s languages are “left behind” in NLP research, with little or no labeled data\nLanguage models perform worse on lower-resource languages, and safety measures can be weaker in them (Yong et al., 2023 showed that translating harmful requests into low-resource languages could bypass safety filters)"
+    "text": "The language gap\n\nThere are more than 7,000 languages in the world, and about 45% are endangered (Ethnologue)\nMost AI training data is in a handful of languages, with English dominating the web and training datasets\nJoshi et al. (2020) found that the vast majority of the world’s languages are “left behind” in NLP research, with little or no labeled data\nLanguage models perform worse on lower-resource languages, and safety measures can be weaker in them (Yong et al., 2023 showed that translating harmful requests into low-resource languages could bypass safety filters)"
   },
   {
     "objectID": "slides/slides-09-02.html#two-ways-to-be-harmed",
@@ -4904,14 +4904,14 @@
     "href": "slides/slides-09-02.html#building-the-model",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "Building the model",
-    "text": "Building the model\n\nCommunity data collection: in 2018, Te Hiku ran a campaign asking people across the country to record themselves reading sentences in te reo Māori. They collected more than 300 hours of labeled speech in about 10 days (Mahelona et al., NeurIPS 2020)\nMotivation came from community connection (iwi, schools, and families competing in teams), not payment\nFirst model: built using open-source speech recognition (Mozilla’s DeepSpeech), later with NVIDIA NeMo\nResult: a speech recognition model that transcribes te reo Māori with about 92% accuracy, now part of their Papa Reo language platform (NVIDIA, 2023)"
+    "text": "Building the model\n\nCommunity data collection: in 2018, Te Hiku ran a campaign asking people across the country to record themselves reading phonetically balanced sentences in te reo Māori. They collected more than 300 hours of labeled speech in about 10 days (Mahelona et al., NeurIPS 2020)\nFramed as an online competition, not payment\nFirst model: built using open-source speech recognition (Mozilla’s DeepSpeech), later with NVIDIA NeMo\nResult: a speech recognition model that transcribes te reo Māori with about 92% accuracy, now part of their Papa Reo language platform under the Kaitiakitanga License"
   },
   {
     "objectID": "slides/slides-09-02.html#data-sovereignty",
     "href": "slides/slides-09-02.html#data-sovereignty",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "Data sovereignty",
-    "text": "Data sovereignty\nWhat makes this project stand out is not only the technology, it is who controls the data.\n\nTe Hiku refused offers to sell or hand over their data to large companies, arguing that a community’s language data should not be used to build products that are sold back to that community\nMāori data sovereignty: data about Māori should be subject to Māori governance (Te Mana Raraunga, Māori Data Sovereignty Network)\nKaitiakitanga: guardianship. Te Hiku sees itself not as the owner of the data but as its kaitiaki (guardian), entrusted by the community\n\n\n“In the digital world, data is like land.” – Peter-Lucas Jones, CEO of Te Hiku Media, named to the TIME100 AI list in 2024 (Te Ao News, 2024)\n\nTheir model is now used by Radio New Zealand and the New Zealand Qualifications Authority."
+    "text": "Data sovereignty\n\nData is the last frontier of colonization. They took our land and then tried to sell it back to us. Now they’re taking our data and trying to sell it back to us as a service.\n\n– Te Hiku Media"
   },
   {
     "objectID": "slides/slides-09-02.html#the-kaitiakitanga-license",
@@ -4925,28 +4925,28 @@
     "href": "slides/slides-09-02.html#group-discussion-te-hiku-and-ostrom",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "Group discussion: Te Hiku and Ostrom",
-    "text": "Group discussion: Te Hiku and Ostrom\nRecall Ostrom’s design principles for long-lasting commons:\n\nClear boundaries (who can use the resource)\nRules fit local conditions, and those affected can participate in changing them\nMonitoring and graduated sanctions for rule breakers\nAccessible ways to resolve conflicts\n\nDiscuss:\n\nWhich of these principles can you find in Te Hiku’s approach?\nHow is the Kaitiakitanga License different from both proprietary and open-source approaches?\nWhat are the trade-offs? (e.g., Could restricting access slow down the spread of tools that would help other speakers?)"
+    "text": "Group discussion: Te Hiku and Ostrom\nRecall Ostrom’s design principles for long-lasting commons:\n\nClear boundaries (who can use the resource)\nRules fit local conditions, and those affected can participate in changing them\nMonitoring and graduated sanctions for rule breakers\nAccessible ways to resolve conflicts\n\nDiscuss:\n\nWhich of these principles can you find in Te Hiku’s approach?\nHow is the Kaitiakitanga License different from both proprietary and open-source approaches?\nHow can other communities apply this license to their data?"
   },
   {
     "objectID": "slides/slides-09-02.html#care-principles",
     "href": "slides/slides-09-02.html#care-principles",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "CARE principles",
-    "text": "CARE principles\nThe CARE Principles for Indigenous Data Governance (Global Indigenous Data Alliance, 2019) complement the FAIR principles (Findable, Accessible, Interoperable, Reusable) used in open science:\n\nCollective benefit: data ecosystems should be designed so Indigenous peoples benefit\nAuthority to control: Indigenous peoples’ rights and interests in their data must be recognized, and their authority to govern it respected\nResponsibility: those working with the data must show how it supports self-determination and collective benefit\nEthics: Indigenous peoples’ rights and wellbeing should be the main concern at all stages of the data life cycle\n\n“Be FAIR and CARE”: open data is not automatically just data."
+    "text": "CARE principles\nThe CARE Principles for Indigenous Data Governance complement the FAIR principles (Findable, Accessible, Interoperable, Reusable) used in open science:\n\nCollective benefit: data ecosystems should be designed so Indigenous peoples benefit\nAuthority to control: Indigenous peoples’ rights and interests in their data must be recognized, and their authority to govern it respected\nResponsibility: those working with the data must show how it supports self-determination and collective benefit\nEthics: Indigenous peoples’ rights and wellbeing should be the main concern at all stages of the data life cycle\n\n“Be FAIR and CARE”: open data is not automatically just data."
   },
   {
     "objectID": "slides/slides-09-02.html#other-community-led-projects",
     "href": "slides/slides-09-02.html#other-community-led-projects",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "Other community-led projects",
-    "text": "Other community-led projects\n\nMasakhane: a grassroots research community building NLP for African languages, by Africans\nMozilla Common Voice: a crowdsourced, openly licensed voice dataset in over 100 languages, contributed by volunteers\nLelapa AI: a South African company building language models for African languages\nAya (Cohere For AI, 2024): an open multilingual model built with over 3,000 researchers in 119 countries, covering over 100 languages\n\nCompare with the frontier model approach: bigger, more general, built by a few. These projects are often smaller, specific, and built with communities."
+    "text": "Other community-led projects\n\nMasakhane: a grassroots research community building NLP for African languages, by Africans\nMozilla Common Voice: a crowdsourced, openly licensed voice dataset in over 100 languages, contributed by volunteers\nLelapa AI: a South African company building language models for African languages\nAya (Cohere For AI, 2024): an open multilingual model built with over 3,000 researchers in 119 countries, covering over 100 languages\n\nCompare with the frontier model approach: bigger, more general, built by a few. These projects are often smaller, specific, and built with and by communities."
   },
   {
     "objectID": "slides/slides-09-02.html#redefining-the-frontier",
     "href": "slides/slides-09-02.html#redefining-the-frontier",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "Redefining the frontier",
-    "text": "Redefining the frontier\nWhat if “frontier” meant something other than “largest model”?\n\n\n\n\n\n\n\n\n\nScale frontier\nCommunity frontier\n\n\n\n\nGoal\nGeneral capability, AGI\nSpecific needs of a community\n\n\nData\nScraped at scale, often without consent\nContributed with consent, governed collectively\n\n\nBuilt by\nA few large labs\nCommunities, local organizations, researchers\n\n\nSuccess measured by\nBenchmarks, capabilities\nCommunity benefit, language revitalization, self-determination\n\n\nCosts\nEnormous compute, energy, water\nSmaller models, local infrastructure\n\n\n\nIs this a real alternative, or can the two coexist? Can a community frontier survive when frontier models offer “good enough” Māori for free?"
+    "text": "Redefining the frontier\nWhat if “frontier” meant something other than “largest model”?\n\n\n\n\n\n\n\n\n\nScale frontier\nCommunity frontier\n\n\n\n\nGoal\nGeneral capability, “AGI”\nSpecific needs of a community\n\n\nData\nScraped at scale, often without consent\nContributed with consent, governed collectively\n\n\nBuilt by\nA few large labs\nCommunities, local organizations, researchers\n\n\nSuccess measured by\nBenchmarks, capabilities\nCommunity benefit, language revitalization, self-determination\n\n\nCosts\nEnormous compute, energy, water\nSmaller models, local infrastructure"
   },
   {
     "objectID": "slides/slides-09-02.html#discussion-ethics-frameworks",
@@ -4960,7 +4960,7 @@
     "href": "slides/slides-09-02.html#group-activity-design-a-hopeful-project",
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "Group Activity: Design a hopeful project",
-    "text": "Group Activity: Design a hopeful project\nIn groups, design a community-centered AI project for a community you know (your hometown, a language you speak, a cultural or student group, a disability community, a group of workers…).\n\nNeed: What problem does the community itself want solved?\nData: What data is needed? Who contributes it, with what consent?\nGovernance: Who controls the data and model? What uses are not allowed? (Write one license clause)\nBenefit: How do benefits return to the community?\nRisk: What could go wrong? What would make you stop the project?\n\nShare with the class: how does your project differ from a frontier AI approach?"
+    "text": "Group Activity: Design a hopeful project\nIn groups, design a community-centered AI project for a community you know (your hometown, a language you speak, a cultural or student group, a disability community, a group of workers…).\n\nNeed: What problem does the community itself want solved?\nData: What data is needed? Who contributes it, with what consent?\nGovernance: Who controls the data and model? What uses are not allowed? (Write one license clause)\nBenefit: How do benefits return to the community?\nRisk: What could go wrong? What would make you stop the project?\n\nShare with the class: how does your project differ from a frontier (general) AI approach?"
   },
   {
     "objectID": "slides/slides-09-02.html#references-and-further-readings",
@@ -5240,7 +5240,7 @@
     "href": "slides/slides-09-01.html#frontier-safety",
     "title": "Frontier AI: Capabilities, Promises, and Risks",
     "section": "Frontier “safety”",
-    "text": "Frontier “safety”\n\nDoomers vs. Zoomers: Doomers focus on existential risk, Zoomers are excited and want to hit the gas pedal, full speed ahead.\n\nWhat is California’s AI safety law?: “In the absence of federal action, California has become the test bed for frontier model governance.”\nFrontier safety frameworks: voluntary company policies that commit to safeguards when models reach capability thresholds (e.g., Anthropic’s Responsible Scaling Policy, OpenAI’s Preparedness Framework, Google DeepMind’s Frontier Safety Framework)"
+    "text": "Frontier “safety”\n\nDoomers vs. Zoomers: Doomers focus on existential risk, Zoomers are excited and want to hit the gas pedal, full speed ahead.\n\nAnthropic’s IPO filing: “The policy requires us to regularly publish detailed risk reports that reflect our perspectives on the overall level of risk posed by our models and how we are mitigating such risks.”\nWhat is California’s AI safety law?: “In the absence of federal action, California has become the test bed for frontier model governance.”\nFrontier safety frameworks: voluntary company policies that commit to safeguards when models reach capability thresholds (e.g., Anthropic’s Responsible Scaling Policy, OpenAI’s Preparedness Framework, Google DeepMind’s Frontier Safety Framework)"
   },
   {
     "objectID": "slides/slides-09-01.html#group-activity-risks-and-benefits",
@@ -5261,6 +5261,13 @@
     "href": "index.html#slides-4",
     "title": "CSCI 3921W - Social, Legal, and Ethical Issues in Computing",
     "section": "Slides",
-    "text": "Slides\n\nFrontier AI: Capabilities, Promises, and Risks"
+    "text": "Slides\n\nFrontier AI: Capabilities, Promises, and Risks\nWhose Future? Language, Sovereignty, and Alternatives\nProfessional Ethics: Responsibility, Codes, and Speaking Up\nWhat Will You Refuse to Build?"
+  },
+  {
+    "objectID": "slides/slides-09-02.html#data-sovereignty-1",
+    "href": "slides/slides-09-02.html#data-sovereignty-1",
+    "title": "Whose Future? Language, Sovereignty, and Alternatives",
+    "section": "Data sovereignty",
+    "text": "Data sovereignty\nWhat makes this project stand out is not only the technology, it is who controls the data.\n\nTe Hiku refused offers to sell or hand over their data to large companies, arguing that a community’s language data should not be used to build products that are sold back to that community\nMāori data sovereignty: data about Māori should be subject to Māori governance (Te Mana Raraunga, Māori Data Sovereignty Network)\nKaitiakitanga: guardianship. Te Hiku sees itself not as the owner of the data but as its kaitiaki (guardian), entrusted by the community\n\n\n“In the digital world, data is like land.” – Peter-Lucas Jones, CEO of Te Hiku Media, named to the TIME100 AI list in 2024 (Te Ao News, 2024)\n\nTheir model is now used by Radio New Zealand and the New Zealand Qualifications Authority."
   }
 ]
