@@ -4995,42 +4995,42 @@
     "href": "slides/slides-10-01.html#warm-up",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Warm-up",
-    "text": "Warm-up\nBefore we start, answer in your journal:\n\nImagine it is your first year at your first job. Your manager asks you to implement a feature you think will harm users. What do you do first?\nWhat would make it hard for you to say no (money, visa status, student loans, team, reputation, career)?\nWho would you talk to?"
+    "text": "Warm-up\nBefore we start, answer in your journal:\n\nImagine it is your first year at your first job. Your manager asks you to implement a feature you think has the potential to harm users. What do you do first?\nWhat would make it hard for you to say no (money, visa status, student loans, team, reputation, career)?\nWho would you talk to?"
   },
   {
     "objectID": "slides/slides-10-01.html#from-past-to-present",
     "href": "slides/slides-10-01.html#from-past-to-present",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "From past to present",
-    "text": "From past to present\nAll semester we have analyzed systems: their histories, their biases, the data they collect, who owns them, and who governs them.\nThis module turns the lens on you, as the person who will design, build, test, deploy, and maintain those systems:\n\nWhat responsibilities do computing professionals have, and to whom?\nWhat do professional codes ask of us, and what are their limits?\nWhat can you do when your job and your ethics conflict?\nWhat will you refuse to build? (next class)"
+    "text": "From past to present\nIn this course, we have analyzed systems: their histories, their biases, the data they collect, who owns them, and who governs them.\nThinking about those who design, build, test, deploy, and maintain these systems:\n\nWhat responsibilities do computing professionals have, and to whom?\nWhat do professional codes ask of us, and what are their limits?\nWhat can you do when your job and your ethics conflict?\nWhat will you refuse to build?"
   },
   {
     "objectID": "slides/slides-10-01.html#is-computing-a-profession",
     "href": "slides/slides-10-01.html#is-computing-a-profession",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Is computing a profession?",
-    "text": "Is computing a profession?\nTraditional professions (medicine, law, civil engineering) share some features:\n\nSpecialized knowledge that the public cannot easily evaluate\nA code of ethics and a duty to the public, not only to the client or employer\nLicensing and the possibility of losing the license for misconduct\n\nIn the U.S., most software developers need no license. A civil engineer who signs off on an unsafe bridge can lose their license; a software engineer who ships unsafe code usually cannot.\nDiscussion: Should software engineers who build safety-critical or high-stakes systems (medical devices, cars, credit, criminal justice, frontier AI) be licensed?"
+    "text": "Is computing a profession?\nTraditional professions (medicine, law, civil engineering) share some features:\n\nSpecialized knowledge that the public cannot easily evaluate\nA code of ethics and a duty to the public, not only to the client or employer\nLicensing and the possibility of losing the license for misconduct\n\nIn the U.S., most software developers need no license. A civil engineer who signs off on an unsafe bridge can lose their license. A software engineer who ships unsafe code usually does not have a license to lose."
   },
   {
     "objectID": "slides/slides-10-01.html#recall-barriers-to-accountability",
     "href": "slides/slides-10-01.html#recall-barriers-to-accountability",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Recall: barriers to accountability",
-    "text": "Recall: barriers to accountability\nFrom our Ariane 5 case, Nissenbaum (1996) identified four barriers to accountability in computing:\n\nThe problem of many hands: so many people contribute that no one feels responsible\nThe problem of bugs: treating software errors as inevitable\nBlaming the computer: “the computer did it”\nOwnership without liability: vendors disclaim responsibility\n\nToday’s question: what does each barrier look like from the inside, when you are one of the many hands?"
+    "text": "Recall: barriers to accountability\nFrom our Ariane 5 case, Nissenbaum (1996) identified four barriers to accountability in computing:\n\nThe problem of many hands: so many people contribute that no one feels responsible\nThe problem of bugs: treating software errors as inevitable\nBlaming the computer: “the computer did it”\nOwnership without liability: vendors disclaim responsibility"
   },
   {
     "objectID": "slides/slides-10-01.html#case-volkswagen-dieselgate",
     "href": "slides/slides-10-01.html#case-volkswagen-dieselgate",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Case: Volkswagen “Dieselgate”",
-    "text": "Case: Volkswagen “Dieselgate”\n\nFrom 2009 to 2015, Volkswagen sold about 11 million diesel cars worldwide with defeat device software: the code detected when the car was being tested for emissions and turned on full pollution controls only during the test\nOn the road, the cars emitted up to 40 times the legal limit of nitrogen oxides\nDiscovered by researchers at West Virginia University, working with the International Council on Clean Transportation (2014)\nVW paid more than $30 billion in fines, settlements, and recalls\nJames Liang, a VW engineer who helped develop the software, was sentenced to 40 months in U.S. federal prison (2017). At sentencing, the judge said the engineer’s loyalty to his employer did not excuse his actions"
+    "text": "Case: Volkswagen “Dieselgate”\n\nFrom 2009 to 2015, Volkswagen sold about 11 million diesel cars worldwide with defeat device software: the code detected when the car was being tested for emissions and turned on full pollution controls only during the test\nDuring normal operation (not when being tested), the cars emitted up to 40 times the legal limit of nitrogen oxides\nResearchers from the International Council on Clean Transportation (ICCT) and mechanical engineers at West Virginia University tested diesel cars on real roads\nVW paid more than $30 billion in fines, settlements, and recalls\nJames Liang, a VW engineer who helped develop the software, was sentenced to 40 months in U.S. federal prison (2017). At sentencing, the judge said the engineer’s loyalty to his employer did not excuse his actions\n\nAnother case: Software for video card manipulated the performance of a popular gaming benchmark"
   },
   {
     "objectID": "slides/slides-10-01.html#discussion-dieselgate",
     "href": "slides/slides-10-01.html#discussion-dieselgate",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Discussion: Dieselgate",
-    "text": "Discussion: Dieselgate\n\nLiang said he was following instructions from his superiors. Is “I was just doing my job” ever a valid defense?\nThe defeat device was a few lines of code inside a large system built by many people. Who else is responsible?\nWhat would you have needed (information, protection, support) to refuse?\nRecall the audit module: an external audit by university researchers found what internal processes did not. What does that tell us?"
+    "text": "Discussion: Dieselgate\nLiang said he was following instructions from his superiors. Prosecutors acknowledged that Liang did not “mastermind” the plan, but argued that he abdicated his responsibility to speak out. They argued that “Sentencing Liang to a three-year term of imprisonment will deter others from making similar rationalizations.”\n\nIs “I was just doing my job” ever a valid defense?\nThe defeat device was a few lines of code inside a large system built by many people. Who else is responsible?\nWhat would you have needed (information, protection, support), as an employee, to refuse to build a defeat device?\nRecall the audit module: an external audit by university researchers found what internal processes did not. What does that tell us?"
   },
   {
     "objectID": "slides/slides-10-01.html#codes-of-ethics",
@@ -5058,42 +5058,42 @@
     "href": "slides/slides-10-01.html#exit-voice-loyalty",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Exit, voice, loyalty",
-    "text": "Exit, voice, loyalty\nEconomist Albert Hirschman (1970) described the options available to members of an organization that is going in a bad direction:\n\nVoice: speak up and try to change things from inside\nExit: leave (quit, transfer, refuse the project)\nLoyalty: stay and go along, hoping things improve\n\nA ladder of options, from less to more costly:\n\nAsk questions and document concerns in writing\nRaise concerns with your manager, the team, ethics/legal/compliance channels\nRefuse a specific task\nOrganize collectively with coworkers\nBlow the whistle: report to regulators, journalists, or the public\nResign (quietly or publicly)"
+    "text": "Exit, voice, loyalty\nEconomist Albert Hirschman (1970) described the options available to members of an organization that is going in a bad direction:\n\nVoice: speak up and try to change things from inside\nExit: leave (quit, transfer, refuse the project)\nLoyalty: exit is delayed and voice might be encouraged (fight for improvement from the inside, or passive acceptance)"
   },
   {
     "objectID": "slides/slides-10-01.html#whistleblowing",
     "href": "slides/slides-10-01.html#whistleblowing",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Whistleblowing",
-    "text": "Whistleblowing\nWhistleblowing: disclosing information about wrongdoing in an organization to people or authorities who can act on it.\nPhilosopher Richard De George (1981) proposed criteria for when whistleblowing is permitted:\n\nThe product or policy will cause serious harm to the public\nYou have reported the concern to your immediate supervisor\nYou have exhausted internal channels\n\nAnd when it becomes obligatory, if additionally:\n\nYou have documented evidence that would convince a reasonable, impartial observer\nYou have good reason to believe that going public will prevent the harm\n\nCritique: these criteria put a heavy burden on the individual. What if internal channels are retaliatory?"
+    "text": "Whistleblowing\nWhistleblowing: disclosing information about wrongdoing in an organization to people or authorities who can act on it.\nPhilosopher Richard DeGeorge (1981) proposed criteria for when whistleblowing is permitted:\n\nThe product or policy will cause serious harm to the public (including users, and innocent bystanders)\nYou have reported the concern to your immediate supervisor\nYou have exhausted internal channels\n\nAnd when it becomes obligatory, if additionally:\n\nYou have documented evidence that would convince a reasonable, impartial observer\nYou have good reason to believe that going public will prevent the harm\n\nCritique: these criteria put a heavy burden on the individual. What if internal channels are retaliatory?"
   },
   {
     "objectID": "slides/slides-10-01.html#speaking-up-in-tech",
     "href": "slides/slides-10-01.html#speaking-up-in-tech",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Speaking up in tech",
-    "text": "Speaking up in tech\n\nFrances Haugen (2021): a Facebook product manager who disclosed internal research showing the company knew about harms of its platforms (recall our disinformation discussion)\nTimnit Gebru (2020): co-lead of Google’s Ethical AI team, who left Google (she says she was fired; Google said she resigned) after a dispute over the “Stochastic Parrots” paper on risks of large language models\n“A Right to Warn about Advanced AI” (2024): current and former employees of frontier AI labs called on companies not to enforce agreements that prevent criticism and to support anonymous reporting of risks\nLegal protections: U.S. law protects some whistleblowers (e.g., for securities fraud). California’s SB 53 (2025) added protections for employees of frontier AI developers who report catastrophic risks"
+    "text": "Speaking up in tech\n\nFrances Haugen (2021): a Facebook product manager who disclosed internal research showing the company knew about harms of its platforms (recall our disinformation discussion)\nTimnit Gebru (2020): co-lead of Google’s Ethical AI team, who left Google (she says she was fired, Google said she resigned) after a dispute over the “Stochastic Parrots” paper on risks of large language models\n“A Right to Warn about Advanced AI” (2024): current and former employees of frontier AI labs called on companies not to enforce agreements that prevent criticism and to support anonymous reporting of risks\nLegal protections: U.S. law protects some whistleblowers. California’s SB 53 (2025) added protections for employees of frontier AI developers who report catastrophic risks"
   },
   {
     "objectID": "slides/slides-10-01.html#who-can-afford-to-speak-up",
     "href": "slides/slides-10-01.html#who-can-afford-to-speak-up",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Who can afford to speak up?",
-    "text": "Who can afford to speak up?\nThe cost of voice and exit is not equal:\n\nWorkers on H-1B visas can lose their legal status if they lose their job\nContractors and gig workers have fewer protections than full-time employees\nPeople with student debt, dependents, or from groups already underrepresented in tech face higher risks\nNon-disclosure and non-disparagement agreements can make speaking up legally risky\n\nCollective action spreads the risk: unions (e.g., the Alphabet Workers Union, founded 2021), open letters, and petitions.\nDiscussion: Is it fair to expect individual engineers to be the last line of defense?"
+    "text": "Who can afford to speak up?\nThe cost of voice and exit is not equal:\n\nWorkers on H-1B visas can lose their legal status if they lose their job\nContractors and gig workers have fewer protections than full-time employees\nPeople with student debt, dependents, or from groups already underrepresented in tech face higher risks\nNon-disclosure and non-disparagement agreements can make speaking up legally risky\n\nCollective action spreads the risk: unions (e.g., the Alphabet Workers Union, founded 2021), open letters, and petitions."
   },
   {
     "objectID": "slides/slides-10-01.html#discussion-ethics-frameworks",
     "href": "slides/slides-10-01.html#discussion-ethics-frameworks",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Discussion: Ethics frameworks",
-    "text": "Discussion: Ethics frameworks\n\nConsequentialism: When does speaking up do more good than harm, including harm to yourself, your coworkers, and your ability to change things later?\nDeontology: Do you have a duty to the public that overrides your duty to your employer (recall Principle 1 of the Software Engineering Code)?\nVirtue ethics: What kind of engineer do you want to become? What habits (asking questions, documenting, saying no to small things) build that character?\nContractualism: Could you justify your decision to the people affected by the system you are building?"
+    "text": "Discussion: Ethics frameworks\n\nWhen does speaking up do more good than harm, including harm to yourself, your coworkers, and your ability to change things later?\nWhat kind of engineer do you want to become? What habits (asking questions, documenting, saying no to small things) build that character?"
   },
   {
     "objectID": "slides/slides-10-01.html#group-activity-the-ladder",
     "href": "slides/slides-10-01.html#group-activity-the-ladder",
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Group Activity: The ladder",
-    "text": "Group Activity: The ladder\nIn groups, for each scenario decide which step(s) of the ladder you would take and why. Identify which ACM principles apply.\n\nYou are a junior developer. A product manager asks you to make the “cancel subscription” button harder to find to reduce cancellations\nYour team’s hiring model ranks women lower for engineering roles. When you raise it, your manager says “the model is just reflecting the data, ship it”\nYou discover your company’s app sends users’ precise location to a data broker, which is not mentioned in the privacy policy\nYou work at an AI lab. You believe a model about to be released has dangerous capabilities that were not reported in its system card"
+    "text": "Group Activity: The ladder\nIn groups, for each scenario decide which step(s) of the ladder you would take and why. Identify which ACM principles apply.\n\nYou are a junior developer. A product manager asks you to make the “cancel subscription” button harder to find to reduce cancellations (dark pattern)\nYour team’s hiring model ranks women lower for engineering roles. When you raise it, your manager says “the model is just reflecting the data, ship it”\nYou discover your company’s app sends users’ precise location to a data broker, which is not mentioned in the privacy policy\nYou work at an AI lab. You believe a model about to be released has dangerous capabilities that were not reported in its system card"
   },
   {
     "objectID": "slides/slides-10-01.html#references-and-further-readings",
@@ -5269,5 +5269,19 @@
     "title": "Whose Future? Language, Sovereignty, and Alternatives",
     "section": "Data sovereignty",
     "text": "Data sovereignty\nWhat makes this project stand out is not only the technology, it is who controls the data.\n\nTe Hiku refused offers to sell or hand over their data to large companies, arguing that a community’s language data should not be used to build products that are sold back to that community\nMāori data sovereignty: data about Māori should be subject to Māori governance (Te Mana Raraunga, Māori Data Sovereignty Network)\nKaitiakitanga: guardianship. Te Hiku sees itself not as the owner of the data but as its kaitiaki (guardian), entrusted by the community\n\n\n“In the digital world, data is like land.” – Peter-Lucas Jones, CEO of Te Hiku Media, named to the TIME100 AI list in 2024 (Te Ao News, 2024)\n\nTheir model is now used by Radio New Zealand and the New Zealand Qualifications Authority."
+  },
+  {
+    "objectID": "slides/slides-10-01.html#exit-voice-loyalty-1",
+    "href": "slides/slides-10-01.html#exit-voice-loyalty-1",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Exit, voice, loyalty",
+    "text": "Exit, voice, loyalty\nA ladder of options, from less to more costly:\n\nAsk questions and document concerns in writing\nRaise concerns with your manager, the team, ethics/legal/compliance channels\nRefuse a specific task\nOrganize collectively with coworkers\nBlow the whistle: report to regulators, journalists, or the public\nResign (quietly or publicly)"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#discussion",
+    "href": "slides/slides-10-01.html#discussion",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Discussion",
+    "text": "Discussion\n\nWhen does speaking up do more good than harm, including harm to yourself, your coworkers, and your ability to change things later?\nWhat kind of engineer do you want to become? What habits (asking questions, documenting, saying no to small things) build that character?"
   }
 ]
