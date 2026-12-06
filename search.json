@@ -5119,105 +5119,105 @@
   {
     "objectID": "slides/slides-10-02.html#qa-10-minutes",
     "href": "slides/slides-10-02.html#qa-10-minutes",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Q&A (10 minutes)",
     "text": "Q&A (10 minutes)\nQ&A about ethics, computing, and logistics of the course.\nNo question is too silly, naive, controversial, basic, or advanced."
   },
   {
     "objectID": "slides/slides-10-02.html#warm-up",
     "href": "slides/slides-10-02.html#warm-up",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Warm-up",
-    "text": "Warm-up\nBefore we start, answer in your journal:\n\nIs there any technology you would never work on, no matter the salary? Why?\nIs there any technology you would work on only under certain conditions? What conditions?\nDid your answers change since the beginning of the semester?"
+    "text": "Warm-up\nBefore we start, answer in your journal:\n\nIs there any technology you would never work on, no matter the salary/compensation? Why?\nIs there any technology you would work on only under certain conditions? What conditions?\nDid your answers change since the beginning of the semester?"
   },
   {
     "objectID": "slides/slides-10-02.html#from-last-class",
     "href": "slides/slides-10-02.html#from-last-class",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "From last class",
-    "text": "From last class\nLast class we looked at:\n\nThe barriers to accountability when you are one of many hands\nWhat professional codes ask of us, and their limits\nThe ladder of voice and exit: asking questions, raising concerns, refusing, organizing, whistleblowing, resigning\nWho can afford to speak up\n\nToday we focus on refusal:\n\nWhat does it look like when tech workers refuse to build something?\nDoes refusal work?\nWhere are your red lines, and how will you keep them?"
+    "text": "From last class\nThis semester so far we looked at:\n\nThe barriers to accountability when you are one of many hands\nWhat professional codes ask of us, and their limits\nThe ladder of voice and exit: asking questions, raising concerns, refusing, organizing, whistleblowing, resigning\nWho can afford to speak up\n\nToday we focus on refusal:\n\nWhat does it look like when tech workers refuse to build something?\nDoes refusal work?\nWhere are your red lines, and how will you keep them?"
   },
   {
     "objectID": "slides/slides-10-02.html#case-never-again-pledge-2016",
     "href": "slides/slides-10-02.html#case-never-again-pledge-2016",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Case: Never Again pledge (2016)",
-    "text": "Case: Never Again pledge (2016)\n\nIn December 2016, after proposals for a registry of Muslims in the U.S., thousands of tech workers signed the Never Again pledge\nSigners pledged to refuse to help build databases that identify people by race, religion, or national origin for government targeting\nThe pledge explicitly referenced history: IBM’s punch card technology had been used to organize census data in Nazi Germany (Black, 2001)\n\n\n“We refuse to participate in the creation of databases of identifying information for the United States government to target individuals based on race, religion, or national origin.”\n\nConnect to the past: our privacy and surveillance module. Why is it easier to refuse before a system is built than after?"
+    "text": "Case: Never Again pledge (2016)\n\nIn December 2016, after proposals for a registry of Muslims in the U.S., thousands of tech workers signed the Never Again pledge\nSigners pledged to refuse to help build databases that identify people by race, religion, or national origin for government targeting\nThe pledge explicitly referenced history: IBM’s punch card technology had been used to organize census data in Nazi Germany (Black, 2001)\n\n\n“We refuse to participate in the creation of databases of identifying information for the United States government to target individuals based on race, religion, or national origin.”"
   },
   {
     "objectID": "slides/slides-10-02.html#case-google-and-project-maven-2018",
     "href": "slides/slides-10-02.html#case-google-and-project-maven-2018",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Case: Google and Project Maven (2018)",
-    "text": "Case: Google and Project Maven (2018)\n\nProject Maven: a U.S. Department of Defense project using AI to analyze drone surveillance footage. Google had a contract to provide AI tools\nAbout 4,000 Google employees signed a letter stating “Google should not be in the business of war,” and about a dozen resigned\nIn June 2018, Google announced it would not renew the contract, and published its AI Principles, including a pledge not to design AI for weapons or for surveillance “violating internationally accepted norms”\nIn February 2025, Google removed that pledge from its AI principles, citing global competition and national security\n\nDiscussion: Did the refusal work? For how long? What happens to a company commitment when leadership or circumstances change?"
+    "text": "Case: Google and Project Maven (2018)\n\nProject Maven: a U.S. Department of Defense project using AI to analyze drone surveillance footage. Google had a contract to provide AI tools\nAbout 4,000 Google employees signed a letter stating “Google should not be in the business of war,” and about a dozen resigned\nIn June 2018, Google announced it would not renew the contract, and published its AI Principles, including a pledge not to design AI for weapons or for surveillance “violating internationally accepted norms”\nIn February 2025, Google removed that pledge from its AI principles, citing global competition and national security"
   },
   {
     "objectID": "slides/slides-10-02.html#refusal-has-costs",
     "href": "slides/slides-10-02.html#refusal-has-costs",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Refusal has costs",
-    "text": "Refusal has costs\n\nWorker organizing around company contracts with militaries, governments, and immigration enforcement has continued across Microsoft, Amazon, Salesforce, and Google since 2018\nIn April 2024, Google fired about 50 employees after sit-in protests over Project Nimbus, a cloud computing contract with the Israeli government. Google said the protests disrupted work and violated company policy\nRefusal can lead to job loss, and companies may simply give the work to someone else, or to another company\n\nDiscussion:\n\nIf someone else will build it anyway, does your refusal matter?\nWhat is the difference between refusing as an individual and refusing collectively?\nWhere is the line between legitimate protest and disrupting your employer?"
+    "text": "Refusal has costs\n\nWorker organizing around company contracts with militaries, governments, and immigration enforcement has continued across Microsoft, Amazon, Salesforce, and Google since 2018\nIn April 2024, Google fired about 50 employees after sit-in protests over Project Nimbus, a cloud computing contract with the Israeli government. Google said the protests disrupted work and violated company policy"
   },
   {
     "objectID": "slides/slides-10-02.html#arguments-about-refusal",
     "href": "slides/slides-10-02.html#arguments-about-refusal",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Arguments about refusal",
-    "text": "Arguments about refusal\n\n\n\n\n\n\n\nArgument\nResponse\n\n\n\n\n“If I don’t build it, someone else will.”\nMaybe, but it may be built later, worse, or not at all. And you are responsible for your actions\n\n\n“It’s better to be inside and change it from within.”\nSometimes true. How will you know when voice has failed? What is your exit condition?\n\n\n“Technology is neutral, it’s how people use it.”\nLangdon Winner (“Do Artifacts Have Politics?”, 1980) argues that some designs embed choices about power and make some uses much more likely\n\n\n“I’m just an engineer, it’s not my decision.”\nRecall the many hands problem and Dieselgate\n\n\n“Refusing is a privilege.”\nTrue, and that is why collective action and legal protections matter"
+    "text": "Arguments about refusal\n\n\n\n\n\n\n\nArgument\nResponse\n\n\n\n\n“If I don’t build it, someone else will.”\nWhat is the impact of your actions on your values\n\n\n“It’s better to be inside and change it from within.”\nSometimes true. How will you know when voice has failed? What is your exit condition?\n\n\n“I’m just an engineer, it’s not my decision.”\nRecall the many hands problem and Dieselgate\n\n\n“Refusing is a privilege.”\nTrue, and that is why collective action and legal protections matter"
   },
   {
     "objectID": "slides/slides-10-02.html#refusal-as-design-practice",
     "href": "slides/slides-10-02.html#refusal-as-design-practice",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Refusal as design practice",
     "text": "Refusal as design practice\nRefusal is not only saying “no.” It can also be generative:\n\nThe Feminist Data Manifest-No (2019) pairs each refusal with a commitment to something else (“We refuse… We commit…”)\nRecall the Te Hiku Media case: refusing to sell their language data made room for community-governed technology\nRecall the algorithmic justice module: some systems should be constrained or not built at all, and the alternative might be a non-technical solution\nRefusal can be partial: “I will build this, but only with an audit, opt-in consent, a kill switch, or without this feature”"
   },
   {
     "objectID": "slides/slides-10-02.html#red-lines-vs.-conditions",
     "href": "slides/slides-10-02.html#red-lines-vs.-conditions",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Red lines vs. conditions",
     "text": "Red lines vs. conditions\n\n\n\n\n\n\n\n\n\nRed line\nConditions\n\n\n\n\nMeaning\nI will not do this, under any circumstances\nI will do this only if…\n\n\nExample\n“I will not build systems designed to target people based on religion”\n“I will build a facial recognition feature only with opt-in consent and an independent bias audit”\n\n\nRisk\nCan be too broad to apply in practice\nConditions can be slowly eroded (“just this once”)\n\n\n\nWhy decide in advance? In the moment, pressure and rationalization are strong. Writing your commitments down and sharing them with others makes them harder to quietly drop."
   },
   {
     "objectID": "slides/slides-10-02.html#slippery-slopes",
     "href": "slides/slides-10-02.html#slippery-slopes",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Slippery slopes",
-    "text": "Slippery slopes\nMost unethical systems are not built in a single dramatic decision, but in many small steps:\n\n“It’s just a prototype”\n“We’ll add privacy controls later”\n“Legal says it’s allowed”\n“Everyone in the industry does this”\n“The metric went up”\n\nDiscussion: What are warning signs in a project that you should pause and ask questions? Think back to the cases we studied this semester (Horizon, Robodebt, COMPAS, Dieselgate, Maven…)."
+    "text": "Slippery slopes\nMost unethical systems are not built in a single dramatic decision, but in many small steps:\n\n“It’s just a prototype”\n“We’ll add privacy controls later”\n“Legal says it’s allowed”\n“Everyone in the industry does this”\n“The metric went up”\n\nDiscussion: What are warning signs in a project that you should pause and ask questions? Think back to the cases we studied this semester (Horizon, Robodebt, COMPAS, Dieselgate, etc.)."
   },
   {
     "objectID": "slides/slides-10-02.html#group-activity-red-lines",
     "href": "slides/slides-10-02.html#group-activity-red-lines",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Group Activity: Red lines",
-    "text": "Group Activity: Red lines\nPart 1 (individually, 10 minutes): write your list:\n\nTwo red lines: things you will not build or do\nTwo conditional commitments: things you would build only if certain conditions are met\nOne warning sign that would make you pause and ask questions\nOne person or group you would go to for support\n\nPart 2 (groups, 15 minutes): share and compare.\n\nWhere do your red lines overlap? Where do they differ, and why (values, positionality, frameworks)?\nPick one red line and stress test it: what would make it hard to keep (money, promotion, visa, team pressure, “someone else will do it”)?\nWhat support (from coworkers, unions, laws, professional organizations) would help you keep it?"
+    "text": "Group Activity: Red lines\nPart 1 (individually, 10 minutes) write in your journal:\n\nTwo red lines: things you will not build or do\nTwo conditional commitments: things you would build only if certain conditions are met\nOne warning sign that would make you pause and ask questions\nOne person or group you would go to for support\n\nBe concrete: “I will be ethical” is not a commitment. “I will ask for a bias audit before deploying any model that makes decisions about people” is"
   },
   {
     "objectID": "slides/slides-10-02.html#discussion-ethics-frameworks",
     "href": "slides/slides-10-02.html#discussion-ethics-frameworks",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Discussion: Ethics frameworks",
     "text": "Discussion: Ethics frameworks\n\nConsequentialism: If refusal does not stop a system from being built, is it still the right thing to do?\nDeontology: Are there things that are wrong to build regardless of the consequences?\nVirtue ethics: What does integrity mean for a computing professional?\nDigital humanism: How can you keep humans at the center of the systems you build?\nYour own framework (from Paper 1): what does it say about your red lines?"
   },
   {
     "objectID": "slides/slides-10-02.html#connection-to-paper-3",
     "href": "slides/slides-10-02.html#connection-to-paper-3",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Connection to Paper 3",
     "text": "Connection to Paper 3\nIn your reflection paper, you will articulate a forward-looking professional commitment: how you intend to act as someone who will design, build, deploy, or govern computing systems.\nToday’s red lines activity is a starting point:\n\nLook back at your positionality (Paper 0) and your ethics framework (Paper 1). Do your red lines follow from them?\nUse specific cases, readings, and journal entries from the semester as evidence for how you got there\nBe concrete: “I will be ethical” is not a commitment. “I will ask for a bias audit before deploying any model that makes decisions about people” is"
   },
   {
     "objectID": "slides/slides-10-02.html#references-and-further-readings",
     "href": "slides/slides-10-02.html#references-and-further-readings",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "References and Further Readings",
     "text": "References and Further Readings\n\nBlack, E. (2001). IBM and the Holocaust. Crown.\nCifor, M., Garcia, P., Cowan, T. L., Rault, J., Sutherland, T., Chan, A., Rode, J., Hoffmann, A. L., Salehi, N., & Nakamura, L. (2019). Feminist Data Manifest-No.\nGoogle (2018). AI at Google: Our principles.\nNever Again pledge (2016).\nTarnoff, B., & Weigel, M. (Eds.). (2020). Voices from the Valley: Tech Workers Talk About What They Do—and How They Do It. FSG Originals x Logic.\nWinner, L. (1980). Do artifacts have politics? Daedalus, 109(1), 121–136."
   },
   {
     "objectID": "slides/slides-10-02.html#journal-writing",
     "href": "slides/slides-10-02.html#journal-writing",
-    "title": "Professional Ethics: What Will You Refuse to Build?",
+    "title": "What Will You Refuse to Build?",
     "section": "Journal Writing",
     "text": "Journal Writing\nReflect on what you liked and disliked about this lecture, what you learned, and what you wished you’d learned.\n\nWhat you learned from the lecture and discussion – this can be something that surprised you, something you had not considered before, a new way of thinking about something\nWhat you wish you’d learned from the discussion – this can be questions you still have and questions you would like to explore further\nAnything you liked or disliked"
   },
@@ -5261,7 +5261,7 @@
     "href": "index.html#slides-4",
     "title": "CSCI 3921W - Social, Legal, and Ethical Issues in Computing",
     "section": "Slides",
-    "text": "Slides\n\nFrontier AI: Capabilities, Promises, and Risks\nWhose Future? Language, Sovereignty, and Alternatives\nProfessional Ethics: Responsibility, Codes, and Speaking Up\nWhat Will You Refuse to Build?"
+    "text": "Slides\n\nFrontier AI: Capabilities, Promises, and Risks\nWhose Future? Language, Sovereignty, and Alternatives\nProfessional Ethics: Responsibility, Codes, and Speaking Up\nWhat Will You Refuse to Build?\nTendencies across the Globe"
   },
   {
     "objectID": "slides/slides-09-02.html#data-sovereignty-1",
@@ -5283,5 +5283,201 @@
     "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
     "section": "Discussion",
     "text": "Discussion\n\nWhen does speaking up do more good than harm, including harm to yourself, your coworkers, and your ability to change things later?\nWhat kind of engineer do you want to become? What habits (asking questions, documenting, saying no to small things) build that character?"
+  },
+  {
+    "objectID": "slides/slides-10-01.html#student-rating-of-teaching",
+    "href": "slides/slides-10-01.html#student-rating-of-teaching",
+    "title": "Professional Ethics: Responsibility, Codes, and Speaking Up",
+    "section": "Student Rating of Teaching",
+    "text": "Student Rating of Teaching\nPlease complete this course+instructor ratings. Link can be found on canvas (under announcements).\nI appreciate your time and attention - your honest and constructive feedback will help me improve the course in the future."
+  },
+  {
+    "objectID": "slides/slides-11-01.html#what-is-happening-related-to-aifrontier-ai-outside-the-us",
+    "href": "slides/slides-11-01.html#what-is-happening-related-to-aifrontier-ai-outside-the-us",
+    "title": "Tendencies across the Globe",
+    "section": "What is happening related to AI/Frontier AI outside the US?",
+    "text": "What is happening related to AI/Frontier AI outside the US?\n\nKenya: content moderation and data workers\nIndia: building AI at population scale, with a light-touch approach\nChina: detailed AI rules\nBrazil: rights-based regulation and conflicts with platforms\nEurope (not a single country, the EU): regulation that travels"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#content-moderation-workers",
+    "href": "slides/slides-11-01.html#content-moderation-workers",
+    "title": "Tendencies across the Globe",
+    "section": "Content moderation workers",
+    "text": "Content moderation workers\n\nThousands of human content moderators work behind the scenes for the safety of AI tools and social media\nThis data work is often outsourced to low-income countries (Kenya, the Philippines, India, Venezuela, Colombia…)\nFor example, workers in Kenya are paid very little (less than $2.00 per hour) to label violent and sexual content (TIME, 2023)\nThey are forced to cope with the disturbing images/video/media with little or no mental health care support\nFormer moderators organized to seek compensation\n\nRecall: “ghost work” (Gray & Suri, 2019) from our frontier AI module."
+  },
+  {
+    "objectID": "slides/slides-11-01.html#more-freedoms-fewer-prohibitions",
+    "href": "slides/slides-11-01.html#more-freedoms-fewer-prohibitions",
+    "title": "Tendencies across the Globe",
+    "section": "More freedoms, fewer prohibitions",
+    "text": "More freedoms, fewer prohibitions\nThe DMA focuses on giving users more choices, not only banning things:\n\nInteroperability: In Europe, you can send messages to WhatsApp users through other platforms\nPortability: Your list of friends should be yours to move to another platform as you wish\nChoice screens: users pick their default browser and search engine\nApp stores: Apple must allow other app stores and ways to install apps on iPhones in the EU\n2025: The EU fined Apple (€500 million) and Meta (€200 million) for breaking DMA rules\n\nConnect to past: enclosure and the commons. Is your social network (your list of friends) yours, the platform’s, or shared?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#discussion",
+    "href": "slides/slides-11-01.html#discussion",
+    "title": "Tendencies across the Globe",
+    "section": "Discussion",
+    "text": "Discussion\n\nIf you could download the list of all the people that follow you with their contact information: would you like to have that feature? What concerns would you have about platforms offering this feature?\nYour followers did not consent to being moved with you. Whose data is it?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#qa-10-minutes",
+    "href": "slides/slides-11-01.html#qa-10-minutes",
+    "title": "Tendencies across the Globe",
+    "section": "Q&A (10 minutes)",
+    "text": "Q&A (10 minutes)\nQ&A about ethics, computing, and logistics of the course.\nNo question is too silly, naive, controversial, basic, or advanced."
+  },
+  {
+    "objectID": "slides/slides-11-01.html#warm-up",
+    "href": "slides/slides-11-01.html#warm-up",
+    "title": "Tendencies across the Globe",
+    "section": "Warm-up",
+    "text": "Warm-up\nBefore we start, answer in your journal:\n\nName one technology you use every day that was built, trained, moderated, or regulated outside the U.S. How do you know?\nWhen you hear “AI policy,” which countries come to mind first? Why those?\nDo you think the U.S. sets the rules for technology for the rest of the world, or the other way around?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#from-past-to-present",
+    "href": "slides/slides-11-01.html#from-past-to-present",
+    "title": "Tendencies across the Globe",
+    "section": "From past to present",
+    "text": "From past to present\nMost of our cases this semester were from the U.S., with a few exceptions (GDPR, the EU AI Act, Horizon in the UK, Robodebt in Australia, Te Hiku Media in Aotearoa New Zealand).\nBut computing is global:\n\nData is labeled and content is moderated in one country, models are trained in another, and products are used everywhere\nLaws passed in one place (e.g., GDPR) change how companies behave everywhere\nCountries make different choices about rights, markets, and the role of the state\n\nToday we ask: What is happening related to AI/Frontier AI outside the U.S.?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#why-not-china",
+    "href": "slides/slides-11-01.html#why-not-china",
+    "title": "Tendencies across the Globe",
+    "section": "Why not China?",
+    "text": "Why not China?\nChina has some of the most detailed AI rules in the world:\n\nRules on recommendation algorithms (2022), deepfakes / “deep synthesis” (2023), and generative AI (2023)\nA government algorithm registry, where companies file information about their algorithms\nMandatory labeling of AI-generated content (since September 2025)\n\nBut the goals include keeping content aligned with state values and political control, which makes it hard to compare with rights-based approaches.\nDiscussion: Can a regulation be good on paper (transparency, labeling, registries) but serve goals you disagree with? What would we learn by studying it anyway?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#why-kenya",
+    "href": "slides/slides-11-01.html#why-kenya",
+    "title": "Tendencies across the Globe",
+    "section": "Why Kenya?",
+    "text": "Why Kenya?\nNairobi is sometimes called “Silicon Savannah”:\n\nLarge young, English-speaking, educated workforce\nGood internet infrastructure and a growing tech sector\nOutsourcing firms (e.g., Sama) marketed this work as “impact sourcing”: lifting people out of poverty through digital jobs\nThe wages are low compared to U.S. wages, but the work is often described as a good job locally\n\nDiscussion: Is it exploitation, opportunity, or both? Who gets to decide?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#workers-organize",
+    "href": "slides/slides-11-01.html#workers-organize",
+    "title": "Tendencies across the Globe",
+    "section": "Workers organize",
+    "text": "Workers organize\n\n2022: Former moderator Daniel Motaung sued Meta and Sama in Kenya over working conditions and union-busting\n2023: Over 150 workers formed the African Content Moderators Union\n2023: About 185 moderators sued Meta and its contractors after they lost their jobs when Meta switched outsourcing companies\n2024: Kenya’s Court of Appeal ruled that Meta can be sued in Kenya, even though it is a U.S. company with no office there\nDecember 2024: Medical evaluations filed in court reported that more than 140 former moderators had been diagnosed with PTSD (The Guardian, 2024)\n\nConnect to past: the many hands problem. Who is responsible: Meta, OpenAI, the contractor, or the Kenyan government?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#kenya-as-a-regulator-too",
+    "href": "slides/slides-11-01.html#kenya-as-a-regulator-too",
+    "title": "Tendencies across the Globe",
+    "section": "Kenya as a regulator, too",
+    "text": "Kenya as a regulator, too\nKenya is not only a source of labor:\n\nData Protection Act (2019), inspired by GDPR\n2023: Kenya suspended Worldcoin, a project that scanned people’s irises in exchange for cryptocurrency, over concerns about consent and data security\n2025: Kenya’s High Court ordered Worldcoin to delete the biometric data it had collected in Kenya\n2025: Kenya launched a National AI Strategy\n\nDiscussion: Why might a company choose to collect biometric data in Kenya rather than in the U.S. or the EU?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#india-ai-at-population-scale",
+    "href": "slides/slides-11-01.html#india-ai-at-population-scale",
+    "title": "Tendencies across the Globe",
+    "section": "India: AI at population scale",
+    "text": "India: AI at population scale\n\nMost populous country, with 22 official languages and hundreds more spoken\nDigital Public Infrastructure built by the government:\n\nAadhaar: biometric ID (fingerprints, iris) for more than 1.3 billion people\nUPI: real-time payment system used for billions of transactions each month\n\nBhashini: a government platform for translation and speech tools across Indian languages\nIndiaAI Mission (2024): about $1.2 billion for computing power, datasets, and Indian foundation models\nHosted the AI Impact Summit (New Delhi, February 2026), the first global AI summit hosted in the Global South\n\nRecall the language gap from our “Whose future?” class. Who benefits when a government builds language AI, instead of a company or a community?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#india-rights-and-regulation",
+    "href": "slides/slides-11-01.html#india-rights-and-regulation",
+    "title": "Tendencies across the Globe",
+    "section": "India: Rights and regulation",
+    "text": "India: Rights and regulation\n\n2017: India’s Supreme Court recognized privacy as a fundamental right (Puttaswamy), in a case that started with challenges to Aadhaar\nDigital Personal Data Protection Act (2023), with implementing rules adopted in 2025\nNo AI-specific law. In 2025, India released AI governance guidelines that rely on existing laws and voluntary principles rather than a new AI law\n2024: the government issued an advisory requiring permission before releasing “under-tested” AI models, then withdrew that requirement after backlash from industry\nCopyright: news agency ANI sued OpenAI in the Delhi High Court (2024) over the use of its articles for training\n\nDiscussion: India chose to not pass an AI law (for now). What are the risks and benefits of waiting?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#brazil-a-rights-based-approach",
+    "href": "slides/slides-11-01.html#brazil-a-rights-based-approach",
+    "title": "Tendencies across the Globe",
+    "section": "Brazil: A rights-based approach",
+    "text": "Brazil: A rights-based approach\n\nMarco Civil da Internet (2014): an “internet bill of rights” (net neutrality, privacy, freedom of expression)\nLGPD (2018): general data protection law, inspired by GDPR\nAI Bill (PL 2338/2023): passed the Senate in December 2024, still being debated in the Chamber of Deputies\n\nRisk-based, similar to the EU AI Act\nRights for people affected by AI (explanation, contesting decisions, human review)\nWould require payment to copyright holders whose work is used for AI training\n\nBrazilian AI Plan (2024): about R$23 billion (~$4 billion) for AI infrastructure and public services\n\nConnect to past: our IP and commons module. What would a pay-for-training rule do to the AI companies’ fair use arguments?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#brazil-vs.-the-platforms",
+    "href": "slides/slides-11-01.html#brazil-vs.-the-platforms",
+    "title": "Tendencies across the Globe",
+    "section": "Brazil vs. the platforms",
+    "text": "Brazil vs. the platforms\n\nJuly 2024: Brazil’s data protection authority (ANPD) suspended Meta’s plan to train AI on Brazilian users’ public posts. Meta resumed later after changing how users were notified and could opt out\nAugust–October 2024: Brazil’s Supreme Court blocked X (Twitter) nationwide for about 40 days after X refused to comply with court orders and to name a legal representative in Brazil\nJune 2025: Brazil’s Supreme Court ruled that platforms can be liable for some illegal content if they do not remove it after being notified, without waiting for a court order\n\nDiscussion: Should a country be able to block a platform that does not follow its laws? Would your answer change if the country were one whose laws you disagree with?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#the-eu-regulation-that-travels",
+    "href": "slides/slides-11-01.html#the-eu-regulation-that-travels",
+    "title": "Tendencies across the Globe",
+    "section": "The EU: Regulation that travels",
+    "text": "The EU: Regulation that travels\nThe EU is not a single country: 27 member states with a shared set of digital laws.\n\n\n\n\n\n\n\n\nLaw\nYear\nFocus\n\n\n\n\nGDPR\n2018\nData protection as a fundamental right\n\n\nDigital Services Act (DSA)\n2022\nContent moderation, transparency, systemic risks of large platforms\n\n\nDigital Markets Act (DMA)\n2022\nCompetition: rules for “gatekeepers” (Apple, Google, Meta, Amazon, Microsoft, ByteDance, Booking)\n\n\nAI Act\n2024\nRisk-based rules for AI systems and general-purpose AI models\n\n\n\nThe “Brussels effect” (Bradford, 2020): companies often follow EU rules everywhere, because it is easier than building different products for each market. Brazil, Kenya, and India all borrowed from GDPR."
+  },
+  {
+    "objectID": "slides/slides-11-01.html#the-eu-ai-act-where-is-it-now",
+    "href": "slides/slides-11-01.html#the-eu-ai-act-where-is-it-now",
+    "title": "Tendencies across the Globe",
+    "section": "The EU AI Act: Where is it now?",
+    "text": "The EU AI Act: Where is it now?\nRecall the risk-based approach (unacceptable, high, limited, minimal).\n\nFebruary 2025: bans on unacceptable-risk AI (e.g., social scoring) started to apply\nAugust 2025: rules for general-purpose AI models (frontier models) started to apply, with a voluntary Code of Practice signed by most major AI companies\nNovember 2025: the European Commission proposed a “Digital Omnibus” to simplify digital rules and delay some high-risk requirements, after pressure from industry and the U.S. government\n\nDiscussion: Is the EU slowing down innovation, or are other countries racing to the bottom? Who benefits from delays?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#different-answers-to-who-decides",
+    "href": "slides/slides-11-01.html#different-answers-to-who-decides",
+    "title": "Tendencies across the Globe",
+    "section": "Different answers to “who decides?”",
+    "text": "Different answers to “who decides?”\n\n\n\n\n\n\n\n\n\n\nMain driver\nApproach to AI\nExample\n\n\n\n\nU.S.\nMarket\nMostly voluntary, state laws, courts\nLawsuits over training data\n\n\nEU\nRights\nComprehensive, risk-based law\nAI Act, DMA\n\n\nBrazil\nRights + courts\nEU-like bill, strong courts\nBlocking X, suspending Meta AI training\n\n\nIndia\nState + market\nLight-touch guidelines, public infrastructure\nAadhaar, Bhashini\n\n\nKenya\nLabor + courts\nData protection, litigation\nModerators suing Meta\n\n\nChina\nState\nDetailed, targeted rules\nAlgorithm registry, AI labeling\n\n\n\nThese are tendencies, not fixed categories. Every country mixes market, rights, and state power."
+  },
+  {
+    "objectID": "slides/slides-11-01.html#group-activity-global-ai-policy",
+    "href": "slides/slides-11-01.html#group-activity-global-ai-policy",
+    "title": "Tendencies across the Globe",
+    "section": "Group Activity: Global AI policy",
+    "text": "Group Activity: Global AI policy\nEach group gets one country/region (Kenya, India, Brazil, EU).\nPart 1 (10 minutes): Imagine a U.S. company wants to launch an AI hiring tool (recall Mobley v. Workday) trained on data labeled by workers in Kenya.\n\nWhat laws or institutions in your assigned country/region would apply?\nWho would be protected, and who would be left out?\nWhat would the company most likely change in its product?\n\nPart 2 (10 minutes): Share with the class.\n\nWhich approach would you want protecting you? Which would you want as an engineer building the tool?\nIs there anything the U.S. should borrow?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#group-discussion-ethics-frameworks",
+    "href": "slides/slides-11-01.html#group-discussion-ethics-frameworks",
+    "title": "Tendencies across the Globe",
+    "section": "Group Discussion: Ethics frameworks",
+    "text": "Group Discussion: Ethics frameworks\n\nConsequentialism: Does outsourcing content moderation produce more good (jobs, safer platforms) than harm (trauma)? For whom?\nDeontology: Do platforms owe the same duties to a moderator in Nairobi as to an employee in California?\nContractualism: Could the rules of global AI be justified to everyone affected, including the people doing the data work?\nDigital humanism: Which country’s approach keeps humans at the center?\nYour own framework (from Paper 1): which approach does it support?"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#references-and-further-readings",
+    "href": "slides/slides-11-01.html#references-and-further-readings",
+    "title": "Tendencies across the Globe",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nBradford, A. (2020). The Brussels Effect: How the European Union Rules the World. Oxford University Press.\nGray, M. L., & Suri, S. (2019). Ghost Work: How to Stop Silicon Valley from Building a New Global Underclass. Houghton Mifflin Harcourt.\nPerrigo, B. (2023). OpenAI used Kenyan workers on less than $2 per hour to make ChatGPT less toxic. TIME.\nThe Guardian (2024). More than 140 Kenya Facebook moderators diagnosed with severe PTSD.\nRegulation (EU) 2022/1925, Digital Markets Act.\nRegulation (EU) 2022/2065, Digital Services Act."
+  },
+  {
+    "objectID": "slides/slides-11-01.html#references-and-further-readings-1",
+    "href": "slides/slides-11-01.html#references-and-further-readings-1",
+    "title": "Tendencies across the Globe",
+    "section": "References and Further Readings",
+    "text": "References and Further Readings\n\nRegulation (EU) 2024/1689, Artificial Intelligence Act.\nBrazil, Projeto de Lei 2338/2023 (AI Bill).\nIndia, Digital Personal Data Protection Act (2023).\nIndiaAI Mission.\nBhashini."
+  },
+  {
+    "objectID": "slides/slides-11-01.html#journal-writing",
+    "href": "slides/slides-11-01.html#journal-writing",
+    "title": "Tendencies across the Globe",
+    "section": "Journal Writing",
+    "text": "Journal Writing\nReflect on what you liked and disliked about this lecture, what you learned, and what you wished you’d learned.\n\nWhat you learned from the lecture and discussion – this can be something that surprised you, something you had not considered before, a new way of thinking about something\nWhat you wish you’d learned from the discussion – this can be questions you still have and questions you would like to explore further\nAnything you liked or disliked"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#china",
+    "href": "slides/slides-11-01.html#china",
+    "title": "Tendencies across the Globe",
+    "section": "China",
+    "text": "China"
+  },
+  {
+    "objectID": "slides/slides-11-01.html#regulation-restriction-and-control",
+    "href": "slides/slides-11-01.html#regulation-restriction-and-control",
+    "title": "Tendencies across the Globe",
+    "section": "Regulation, restriction and control",
+    "text": "Regulation, restriction and control\nChina has some of the most detailed AI rules in the world:\n\nRules on recommendation algorithms (2022), deepfakes / “deep synthesis” (2023), and generative AI (2023)\nA government algorithm registry, where companies file information about their algorithms\nMandatory labeling of AI-generated content (since September 2025)\n\nBut the goals include keeping content aligned with state values and political control, which makes it hard to compare with rights-based approaches.\nDiscussion: Can a regulation be good on paper (transparency, labeling, registries) but serve goals you disagree with? What would we learn by studying it anyway?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#discussion",
+    "href": "slides/slides-10-02.html#discussion",
+    "title": "What Will You Refuse to Build?",
+    "section": "Discussion",
+    "text": "Discussion\n\nIf someone else will build it anyway, does your refusal matter?\nWhat is the difference between refusing as an individual and refusing collectively?"
+  },
+  {
+    "objectID": "slides/slides-10-02.html#group-activity-red-lines-1",
+    "href": "slides/slides-10-02.html#group-activity-red-lines-1",
+    "title": "What Will You Refuse to Build?",
+    "section": "Group Activity: Red lines",
+    "text": "Group Activity: Red lines\nPart 2 (groups, 15 minutes) share and compare.\n\nWhere do your red lines overlap? Where do they differ, and why (values, positionality, frameworks)?\nPick one red line and stress test it: what would make it hard to keep (money, promotion, visa, team pressure)?\nWhat support (from coworkers, unions, laws, professional organizations) would help you keep it?"
   }
 ]
