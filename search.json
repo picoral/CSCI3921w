@@ -5156,7 +5156,7 @@
     "href": "slides/slides-10-02.html#refusal-has-costs",
     "title": "What Will You Refuse to Build?",
     "section": "Refusal has costs",
-    "text": "Refusal has costs\n\nWorker organizing around company contracts with militaries, governments, and immigration enforcement has continued across Microsoft, Amazon, Salesforce, and Google since 2018\nIn April 2024, Google fired about 50 employees after sit-in protests over Project Nimbus, a cloud computing contract with the Israeli government. Google said the protests disrupted work and violated company policy"
+    "text": "Refusal has costs\n\nWorker organizing against company contracts with militaries, governments, and immigration enforcement has continued across Microsoft, Amazon, Salesforce, and Google\nIn April 2024, Google fired about 50 employees after sit-in protests over Project Nimbus, a cloud computing contract with the Israeli government. Google said the protests disrupted work and violated company policy"
   },
   {
     "objectID": "slides/slides-10-02.html#arguments-about-refusal",
@@ -5170,7 +5170,7 @@
     "href": "slides/slides-10-02.html#refusal-as-design-practice",
     "title": "What Will You Refuse to Build?",
     "section": "Refusal as design practice",
-    "text": "Refusal as design practice\nRefusal is not only saying “no.” It can also be generative:\n\nThe Feminist Data Manifest-No (2019) pairs each refusal with a commitment to something else (“We refuse… We commit…”)\nRecall the Te Hiku Media case: refusing to sell their language data made room for community-governed technology\nRecall the algorithmic justice module: some systems should be constrained or not built at all, and the alternative might be a non-technical solution\nRefusal can be partial: “I will build this, but only with an audit, opt-in consent, a kill switch, or without this feature”"
+    "text": "Refusal as design practice\nRefusal is not only saying “no.”\n\nThe Feminist Data Manifest-No (2019) pairs each refusal with a commitment to something else (“We refuse… We commit…”)\nRecall the Te Hiku Media case: refusing to sell their language data made room for community-governed technology\nSome systems should be constrained or not built at all, and the alternative might be a non-technical solution\nRefusal can be partial: “I will build this, but only with an audit, opt-in consent, a kill switch, or without this feature”"
   },
   {
     "objectID": "slides/slides-10-02.html#red-lines-vs.-conditions",
@@ -5471,7 +5471,7 @@
     "href": "slides/slides-10-02.html#discussion",
     "title": "What Will You Refuse to Build?",
     "section": "Discussion",
-    "text": "Discussion\n\nIf someone else will build it anyway, does your refusal matter?\nWhat is the difference between refusing as an individual and refusing collectively?"
+    "text": "Discussion\n\nIf someone else will build it anyway, does your refusal matter?\nWhat is the difference between refusing as an individual and refusing collectively?\nThe 2018 Google employees’ letter says “This plan will irreparably damage Google’s brand and its ability to compete for talent” - How strong is this argument?"
   },
   {
     "objectID": "slides/slides-10-02.html#group-activity-red-lines-1",
